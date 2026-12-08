@@ -1,0 +1,16 @@
+# 星火伴学 H5 · 资源目录说明
+
+assets/ 下每个文件夹的用途：
+
+- **cover/** 封面与主视觉（5 个文件）：kid-mic、kid-card-a、group、team、qr-douyin
+- **scenes/** 课堂与制作实拍（四步法配图）（7 个文件）：class2、class-hall、focus、raise、clay、handcraft、writing
+- **survey/** 问卷调研照片（2 个文件）：paper1、paper2
+- **gallery/** 孩子作品画廊（21 个文件）：g01–g18（绘画/黏土/剪纸）+ c1–c3（写给老师的信）
+- **letters/** 社区表扬信墙（16 个文件）：L01–L16
+- **honors/** 市级感谢信与证书（11 个文件）：city1–4 感谢信、v1–4 优秀志愿者、c1–3 志愿者证书
+- **press/** 媒体报道截图（8 个文件）：news1–news8
+- **douyin/** 抖音作品封面（9 个文件）：dy1–dy9
+- **accept/** 社区接收证明（1 个文件）：A1
+- **video/** 视频（5 个文件）：3 段完整视频 + 画廊 6 秒循环视频及封面
+- **audio/** 背景音乐（1 个文件）：bgm.mp3
+- **fonts/** 书法字体（32 个文件）：msz、lc + wenkai-body.woff2（霞鹜文楷正文，单文件）

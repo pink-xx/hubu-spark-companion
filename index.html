@@ -1,0 +1,1722 @@
+<!DOCTYPE html>
+<html data-page-node-id="9XzSHYxj6XM4d7MG9plldI" lang="zh-CN"><head data-page-node-id="0Wqyn3DhDaVN6jSQSPD1sM">
+<meta data-page-node-id="yFUdID55Vng0hFPArH2Y1F" charset="UTF-8">
+<meta data-page-node-id="3fTEb7XGib3qgL8d3XSlHi" name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta data-page-node-id="hYnHzTvRE9TkPG9mZEjiEE" name="theme-color" content="#1A0B09">
+<title data-page-node-id="emRxXDNRYUlT7vGLzHtWVp" data-pnid-children="ivtv6fBVplVc8vwfh325qr">星火 · 两弹一星精神志愿宣讲 | 湖北大学</title>
+<meta data-page-node-id="1ckAomDvIfQO736CYp5RFA" name="description" content="六十多年前，他们把名字藏起来，把国家撑起来。今天，我们把这段故事讲给家乡的孩子。">
+<meta data-page-node-id="8RPT3XXYcQdFq4kLXTxTG6" property="og:title" content="星火 · 两弹一星精神志愿宣讲">
+<meta data-page-node-id="sn9rOdsYHILCKBIdDTXmSQ" property="og:description" content="18 天，17 个服务点位，1000 多名孩子。湖北大学星火伴学宣讲团在罗田。">
+<meta data-page-node-id="GD9lqBA9kB5eRGQNag0F9u" property="og:image" content="assets/cover/group.jpg">
+<style data-page-node-id="Vd8jCHGgoHzHcyjJlXvnU9" data-pnid-children="LLmXVMpf2CQVmnXPmONsG6">
+@font-face{font-family:'StarKai';font-style:normal;font-weight:400;font-display:swap;src:url('assets/fonts/wenkai-body.woff2') format('woff2')}
+@font-face{font-family:'StarBrush';src:url('assets/fonts/msz.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'StarScript';src:url('assets/fonts/lc.woff2') format('woff2');font-display:swap}
+:root{
+  --brush:'StarBrush',"STKaiti","KaiTi","Noto Serif CJK SC",serif;
+  --script:'StarScript','StarBrush',"STKaiti",serif;
+  --bg:#1A0B09; --bg2:#100605; --paper:#F6EEE1;
+  --red:#A62B26; --red2:#D94A3D; --gold:#D4A44C;
+  --ink:#2B1B18; --ink2:#5C4A43;
+  --serif:var(--brush);
+  --sans:'StarKai',"STKaiti","KaiTi","PingFang SC","HarmonyOS Sans SC","Microsoft YaHei",sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  background:var(--bg2);color:var(--paper);font-family:var(--sans);
+  line-height:1.85;overflow-x:hidden;
+}
+/* 手机优先，桌面上居中成一条 */
+#app{max-width:520px;margin:0 auto;background:var(--bg);position:relative;overflow:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+
+/* 顶部进度 */
+#bar{position:fixed;top:0;left:0;right:0;height:2px;z-index:60;background:rgba(255,255,255,.06)}
+#bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--red),var(--gold));transition:width .12s linear}
+
+html,body{overflow-x:hidden}
+.screen{
+  position:relative;min-height:100vh;min-height:100svh;
+  padding:76px 26px 84px;display:flex;flex-direction:column;justify-content:center;
+}
+.dark{background:radial-gradient(120% 80% at 50% 0%,#2B0E0A 0%,var(--bg) 55%,var(--bg2) 100%)}
+.paper{background:var(--paper);color:var(--ink)}
+.paper .kicker{color:var(--red)}
+
+.kicker{
+  font-size:12px;letter-spacing:.28em;color:var(--gold);
+  display:flex;align-items:center;gap:10px;margin-bottom:18px;
+}
+.kicker::before{content:"";width:26px;height:1px;background:currentColor;opacity:.7}
+h2{font-family:var(--serif);font-size:30px;line-height:1.5;font-weight:700;letter-spacing:.02em}
+.paper h2{color:var(--red)}
+.lead{margin-top:14px;font-size:15px;color:#C9B39B;line-height:1.95}
+.paper .lead{color:var(--ink2)}
+
+/* 入场 */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.3,1),transform .8s cubic-bezier(.2,.7,.3,1)}
+.in .rv{opacity:1;transform:none}
+.in .rv:nth-child(1){transition-delay:.05s}
+.in .rv:nth-child(2){transition-delay:.14s}
+.in .rv:nth-child(3){transition-delay:.23s}
+.in .rv:nth-child(4){transition-delay:.32s}
+.in .rv:nth-child(5){transition-delay:.41s}
+.in .rv:nth-child(6){transition-delay:.5s}
+.in .rv:nth-child(7){transition-delay:.59s}
+.in .rv:nth-child(8){transition-delay:.68s}
+
+/* ========== 1 封面 ========== */
+#s1{padding:0;justify-content:flex-end;overflow:hidden}
+#s1 .bgimg{position:absolute;inset:0}
+#s1 .bgimg::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(to bottom,rgba(26,11,9,.42) 0%,rgba(26,11,9,.58) 32%,rgba(18,7,6,.93) 58%,rgba(10,4,3,.99) 100%);
+}
+#s1 .bgimg img{filter:saturate(.85) contrast(1.05)}
+#s1 .inner{position:relative;z-index:2;padding:0 30px 92px;width:100%}
+.star{font-family:var(--script);font-size:78px;line-height:1;color:var(--gold);letter-spacing:.22em;text-indent:.22em;
+  text-shadow:0 2px 24px rgba(0,0,0,.55),0 0 46px rgba(212,164,76,.35);opacity:0;transform:translateY(14px);transition:1.1s ease .2s}
+.hline{height:1px;width:0;background:linear-gradient(90deg,var(--gold),transparent);margin:20px 0 18px;transition:width 1s ease .7s}
+.s1-sub{font-size:17px;letter-spacing:.16em;color:#F0E3CD;opacity:0;transform:translateY(10px);transition:.9s ease 1.05s}
+.s1-sub2{font-size:12px;letter-spacing:.3em;color:#A98C6A;margin-top:8px;opacity:0;transition:.9s ease 1.3s}
+#s1.on .star,#s1.on .s1-sub{opacity:1;transform:none}
+#s1.on .s1-sub2{opacity:1}
+#s1.on .hline{width:190px}
+.enter{
+  margin-top:44px;display:inline-flex;align-items:center;gap:10px;
+  padding:13px 30px;border:1px solid rgba(212,164,76,.65);border-radius:999px;
+  color:var(--gold);font-size:14px;letter-spacing:.18em;background:rgba(212,164,76,.06);
+  opacity:0;transition:.3s;cursor:pointer;
+}
+#s1.on .enter{opacity:1;transition:opacity .9s ease 1.6s}
+.enter:active{background:rgba(212,164,76,.2);transform:scale(.97)}
+.enter i{width:0;height:0;border-left:7px solid var(--gold);border-top:5px solid transparent;border-bottom:5px solid transparent;display:block}
+
+/* ========== 2 一句话 ========== */
+#s2{justify-content:center;background:#0D0504}
+.s2line{font-family:var(--serif);font-size:26px;line-height:2.1;letter-spacing:.04em;color:#EFE2CC}
+.s2line span{opacity:0;display:inline-block;transform:translateY(8px);transition:.55s ease}
+.in .s2line span{opacity:1;transform:none}
+.s2line em{font-style:normal;color:var(--gold)}
+.s2sign{margin-top:34px;font-size:12px;letter-spacing:.24em;color:#7A5F49}
+
+/* ========== 3 六词 ========== */
+.six{display:grid;grid-template-columns:1fr 1fr;gap:14px 10px;margin-top:34px}
+.word{
+  position:relative;padding:16px 14px;border:1px solid rgba(166,43,38,.22);border-radius:4px;
+  background:rgba(255,255,255,.55);font-family:var(--serif);font-size:19px;letter-spacing:.1em;color:#9C8A80;
+  transition:1s ease .1s;
+}
+.word::before{content:"";position:absolute;left:-3px;top:50%;width:5px;height:5px;border-radius:50%;background:var(--gold);
+  transform:translateY(-50%) scale(0);transition:.55s ease}
+.in .word{color:var(--red);border-color:rgba(166,43,38,.45);box-shadow:0 6px 20px rgba(166,43,38,.07)}
+.in .word::before{transform:translateY(-50%) scale(1);box-shadow:0 0 10px rgba(212,164,76,.8)}
+.six .word:nth-child(2){transition-delay:.3s}
+.six .word:nth-child(3){transition-delay:.5s}
+.six .word:nth-child(4){transition-delay:.7s}
+.six .word:nth-child(5){transition-delay:.9s}
+.six .word:nth-child(6){transition-delay:1.1s}
+.six-foot{margin-top:26px;font-size:13px;color:var(--ink2);line-height:1.9}
+
+/* ========== 4 时间轴 ========== */
+#s4{padding-top:70px}
+#s4 .tl-hint{margin-top:12px;font-size:12.5px;line-height:1.9;color:var(--ink2);opacity:.85}
+#s4 .tl-hint b{color:var(--red);font-weight:600}
+.tl{margin-top:20px;position:relative;padding-left:52px}
+.tl-item{
+  position:relative;padding:12px 15px;margin-bottom:9px;border-radius:3px;cursor:pointer;
+  background:rgba(255,255,255,.62);border:1px solid rgba(166,43,38,.14);
+  box-shadow:0 3px 10px rgba(120,70,50,.06);
+  transition:transform .22s ease,box-shadow .22s ease,background .22s ease;
+  opacity:0;transform:translateY(14px);
+}
+.in .tl-item{opacity:1;transform:none}
+.tl-item:last-child{margin-bottom:0}
+.tl-item:active{transform:scale(.986);background:#fff}
+@media(hover:hover){
+  .tl-item:hover{transform:translateY(-2px);background:#fff;box-shadow:0 10px 24px rgba(120,70,50,.14)}
+}
+.tl-item::before{
+  content:"";position:absolute;left:-52px;top:0;bottom:-12px;width:2px;
+  background:rgba(166,43,38,.32);
+  transform:scaleY(0);transform-origin:top;transition:transform .7s ease
+}
+.in .tl-item::before{transform:scaleY(1)}
+.tl-item:last-child::before{bottom:auto;height:27px;background:linear-gradient(to bottom,rgba(166,43,38,.32),rgba(166,43,38,.04))}
+.tl-item::after{
+  content:"";position:absolute;left:-59px;top:20px;width:13px;height:13px;border-radius:50%;
+  background:var(--paper);border:3px solid var(--red);transform:scale(0);transition:.45s ease .4s
+}
+.in .tl-item::after{transform:scale(1)}
+.tl-y{font-family:var(--serif);font-size:25px;color:var(--red);letter-spacing:.02em;line-height:1.25}
+.tl-y small{font-size:12.5px;letter-spacing:.1em;color:var(--gold);margin-left:7px;white-space:nowrap}
+.tl-t{margin-top:5px;font-size:13px;color:var(--ink2);line-height:1.75}
+.fold{position:absolute;right:12px;bottom:3px;font-size:9px;line-height:13px;letter-spacing:.14em;
+  color:var(--red);opacity:.5;pointer-events:none;font-style:normal}
+@media(hover:hover){.tl-item:hover .fold{opacity:.85}}
+@media(max-width:340px){.tl-y{font-size:21px}.tl-y small{font-size:11px;margin-left:5px}}
+.tl-item:nth-child(2){transition-delay:.1s}
+.tl-item:nth-child(3){transition-delay:.2s}
+.tl-item:nth-child(4){transition-delay:.3s}
+.tl-item:nth-child(5){transition-delay:.4s}
+.tl-item:nth-child(2)::before,.tl-item:nth-child(2)::after{transition-delay:.12s}
+.tl-item:nth-child(3)::before,.tl-item:nth-child(3)::after{transition-delay:.24s}
+.tl-item:nth-child(4)::before,.tl-item:nth-child(4)::after{transition-delay:.36s}
+.tl-item:nth-child(5)::before,.tl-item:nth-child(5)::after{transition-delay:.48s}
+
+/* ========== 5 人物 ========== */
+.swipe{display:flex;gap:14px;overflow-x:auto;margin:28px -26px 0;padding:4px 26px 18px;
+  scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.swipe::-webkit-scrollbar{display:none}
+.pcard{
+  flex:0 0 240px;scroll-snap-align:center;padding:24px 20px 20px;border-radius:6px;
+  background:linear-gradient(160deg,#3A120E 0%,#250C09 100%);
+  border:1px solid rgba(212,164,76,.22);position:relative;overflow:hidden;
+}
+.pcard::after{content:"功";position:absolute;right:12px;top:12px;font-family:var(--serif);font-size:12px;
+  color:var(--gold);border:1px solid rgba(212,164,76,.5);width:22px;height:22px;line-height:20px;text-align:center;border-radius:2px;opacity:.75}
+.pname{font-family:var(--serif);font-size:25px;color:var(--gold);letter-spacing:.1em}
+.pdeed{margin-top:12px;font-size:13px;color:#C6AE93;line-height:1.9}
+.seal{margin-top:14px;font-size:11px;letter-spacing:.2em;color:#8A6E56}
+.pcard{cursor:pointer;transition:transform .22s ease}
+.pcard:active{transform:scale(.985)}
+.pgo{margin-top:10px;padding-top:10px;border-top:1px solid rgba(212,164,76,.18);
+  display:flex;align-items:center;gap:5px;font-size:10px;letter-spacing:.16em;color:var(--gold);opacity:.72}
+.pgo i{font-style:normal;display:inline-block;transition:transform .25s}
+@media(hover:hover){.pcard:hover .pgo i{transform:translateX(4px)}}
+.swipe-tip2{font-size:11px;letter-spacing:.16em;color:#8A6E56;margin-top:2px;text-align:right}
+.place-row{display:flex;gap:8px;margin-top:22px;flex-wrap:wrap}
+.place{font-size:11.5px;padding:6px 12px;border:1px solid rgba(212,164,76,.3);border-radius:999px;color:#C9AE8C;letter-spacing:.08em}
+.medal{margin-top:24px;font-size:12.5px;color:#9E8065;line-height:1.9;border-left:2px solid var(--red);padding-left:12px}
+
+/* ========== 6 数字 ========== */
+#s6{padding-bottom:70px}
+.gdate{font-size:12.5px;letter-spacing:.18em;color:var(--gold);margin-top:8px}
+.grid6{display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px 8px;margin-top:34px;text-align:center}
+.num{font-family:var(--serif);font-size:34px;color:var(--gold);line-height:1.1;letter-spacing:.01em}
+.num small{font-size:15px;margin-left:1px;color:var(--gold)}
+.numlab{font-size:11.5px;color:#B49B84;margin-top:6px;letter-spacing:.06em}
+.gshot{margin-top:32px;border-radius:6px;overflow:hidden;position:relative;aspect-ratio:16/10}
+.gshot img{transition:transform 1.2s ease}
+.gshot::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 60px rgba(0,0,0,.5);border-radius:6px;pointer-events:none}
+.gshot-sub{position:absolute;right:9px;top:9px;width:116px;height:80px;border-radius:4px;overflow:hidden;
+  border:1.5px solid rgba(255,255,255,.55);box-shadow:0 8px 20px rgba(0,0,0,.55);z-index:2}
+.gshot-cap{display:flex;justify-content:space-between;margin-top:9px;font-size:10px;letter-spacing:.1em;color:#8A6B50}
+
+/* ========== 7 四步 ========== */
+#s7{padding-top:72px}
+.steps{margin-top:22px;position:relative}
+.step{position:relative;padding:0 0 14px 44px}
+.step::before{
+  content:"";position:absolute;left:15px;top:30px;bottom:4px;width:1px;
+  background:repeating-linear-gradient(to bottom,rgba(166,43,38,.45) 0 4px,transparent 4px 9px)
+}
+.step:last-child::before{display:none}
+.dot{
+  position:absolute;left:0;top:0;width:31px;height:31px;border-radius:50%;
+  background:var(--red);color:#fff;font-size:13px;font-family:var(--serif);
+  display:flex;align-items:center;justify-content:center;letter-spacing:0
+}
+.st-h{font-family:var(--serif);font-size:20px;color:var(--red);letter-spacing:.06em}
+.st-d{margin-top:5px;font-size:13px;color:var(--ink2);line-height:1.8}
+.st-pic{display:flex;gap:8px;margin-top:9px;height:74px}
+.st-pic div{flex:1;height:100%;border-radius:4px;overflow:hidden;background:#E7DACA}
+.st-pic img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.st-pic.single div{height:100%}
+.vbtn{
+  display:flex;align-items:center;gap:12px;margin-top:26px;margin-bottom:22px;padding:12px 16px;border-radius:6px;
+  background:var(--red);color:#fff;font-size:14px;cursor:pointer;letter-spacing:.06em;
+  box-shadow:0 8px 22px rgba(166,43,38,.28);
+}
+.vbtn:active{transform:scale(.985);filter:brightness(.95)}
+.play{width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.22);display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.play i{width:0;height:0;border-left:8px solid #fff;border-top:5px solid transparent;border-bottom:5px solid transparent;margin-left:2px}
+
+/* ========== 8 童言 ========== */
+#s8{padding-top:0}
+.hero-img{height:44vh;min-height:300px;position:relative;overflow:hidden;margin:0 -26px}
+.hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(26,11,9,.35),rgba(26,11,9,.06) 40%,var(--bg) 100%)}
+.hero-img img{object-position:50% 28%}
+.quotes{margin-top:-6px}
+.q{position:relative;padding:16px 0 16px 34px;border-bottom:1px dashed rgba(212,164,76,.22)}
+.q::before{content:"\201C";position:absolute;left:0;top:2px;font-family:var(--serif);font-size:44px;color:var(--red2);line-height:1;opacity:.55}
+.q p{font-family:var(--serif);font-size:18px;line-height:1.85;color:#F2E5D0;letter-spacing:.02em}
+.q span{display:block;margin-top:6px;font-size:11.5px;color:#95795F;letter-spacing:.06em}
+
+/* ========== 9 证据 ========== */
+#s9{padding-top:74px}
+.wall{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:26px}
+.wall div{display:flex;align-items:center;justify-content:center;background:#EADFCE}
+.wall div img{width:100%;height:100%;object-fit:contain;filter:brightness(1.04) contrast(1.02)}
+.wall div{aspect-ratio:3/4;overflow:hidden;border-radius:2px;background:#E3D6C4;opacity:0;transform:translateY(14px) scale(.96);transition:.55s ease}
+.in .wall div{opacity:1;transform:none}
+.wall div:nth-child(4n+1){transition-delay:.05s}.wall div:nth-child(4n+2){transition-delay:.1s}
+.wall div:nth-child(4n+3){transition-delay:.15s}.wall div:nth-child(4n){transition-delay:.2s}
+.wall div:nth-child(n+9){transition-delay:.28s}
+.wallcap{margin-top:12px;font-size:12px;color:var(--ink2);display:flex;justify-content:space-between}
+.accs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:24px}
+.accs div{aspect-ratio:3/4;overflow:hidden;border-radius:2px;background:#E3D6C4;border:1px solid #DCCBB4}
+.sub-h{font-family:var(--serif);font-size:17px;color:var(--red);margin-top:34px;letter-spacing:.06em;display:flex;align-items:center;gap:10px}
+.sub-h::after{content:"";flex:1;height:1px;background:rgba(166,43,38,.2)}
+.bars{margin-top:16px}
+.bar-row{display:flex;align-items:center;gap:10px;margin-bottom:9px;font-size:12px;color:var(--ink2)}
+.bar-row b{width:42px;flex:0 0 auto;font-weight:400;letter-spacing:.06em}
+.bar-track{flex:1;height:9px;background:rgba(166,43,38,.1);border-radius:99px;overflow:hidden}
+.bar-fill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--red),var(--red2));transition:width 1.1s cubic-bezier(.2,.7,.3,1) .2s}
+.bar-row i{width:30px;text-align:right;font-style:normal;color:var(--red);font-size:12.5px}
+.dy{margin-top:22px;display:flex;gap:12px;align-items:center;padding:12px;border-radius:6px;background:rgba(166,43,38,.06);border:1px solid rgba(166,43,38,.12)}
+.dy img{width:66px;height:110px;border-radius:4px;flex:0 0 auto;object-fit:cover}
+.dy-t{font-size:12.5px;color:var(--ink2);line-height:1.85}
+.dy-t b{font-family:var(--serif);font-size:20px;color:var(--red);display:block;line-height:1.3}
+
+
+
+/* 暗色屏内的数据条 */
+.note{margin-top:8px;font-size:12px;line-height:1.9;color:var(--ink2)}
+.dark .note{color:#9E8065}
+.dark .bar-row{color:#B49B84}
+.dark .bar-track{background:rgba(255,255,255,.09)}
+.dark .bar-fill{background:linear-gradient(90deg,var(--red2),var(--gold))}
+.dark .bar-row i{color:var(--gold)}
+.dark .dy{background:rgba(212,164,76,.07);border-color:rgba(212,164,76,.2)}
+.dark .dy-t{color:#C6AE93}
+.dark .dy-t b{color:var(--gold)}
+.dy-more{margin-top:18px;font-size:11px;letter-spacing:.04em;color:#7A5C43}
+.dy-more b{color:#B08F6C;font-weight:400}
+
+
+
+
+/* 传播屏放大版数据条 */
+#s11 .bars{margin-top:36px}
+#s11 .bar-row{margin-bottom:26px;font-size:13px}
+#s11 .bar-row b{width:52px;font-size:13.5px;color:#C6AE93}
+#s11 .bar-track{height:10px;background:rgba(255,255,255,.09)}
+#s11 .bar-row i{width:40px;font-size:17px;color:var(--gold);font-family:var(--serif)}
+#s11 .note{font-size:12.5px;margin-top:6px}
+
+/* ========== 不只是那五个名字 ========== */
+#s-crew{padding-top:66px;padding-bottom:56px}
+#s-crew h2{font-size:27px}
+.crew{margin-top:24px}
+.crew-row{
+  display:flex;gap:12px;padding:14px 0;border-bottom:1px solid rgba(212,164,76,.16);
+  opacity:0;transform:translateY(10px);transition:opacity .55s ease,transform .55s ease
+}
+.in .crew-row{opacity:1;transform:none}
+.crew-row:nth-child(1){transition-delay:.05s}
+.crew-row:nth-child(2){transition-delay:.15s}
+.crew-row:nth-child(3){transition-delay:.25s}
+.crew-row:nth-child(4){transition-delay:.35s;border-bottom:none}
+.crew-no{
+  flex:0 0 auto;font-family:var(--serif);font-size:11px;letter-spacing:.1em;
+  color:var(--gold);padding-top:5px
+}
+.crew-b{flex:1;min-width:0}
+.crew-name{
+  font-family:var(--serif);font-size:17px;font-weight:700;color:#F4E6D6;
+  display:flex;align-items:baseline;gap:7px;line-height:1.4
+}
+.crew-name span{
+  font-family:var(--sans);font-size:10.5px;font-weight:400;
+  letter-spacing:.12em;color:#A98A72;flex:0 0 auto
+}
+.crew-row p{margin-top:5px;font-size:12.5px;line-height:1.85;color:#C5AE9D;text-align:justify;text-wrap:pretty}
+.crew-tail{
+  margin-top:20px;text-align:center;font-family:var(--serif);font-size:15px;
+  color:#F4E6D6;letter-spacing:.02em;line-height:1.7
+}
+.crew-tail em{font-style:normal;color:var(--gold);font-weight:700}
+@media(max-width:340px){
+  #s-crew h2{font-size:24px}
+  .crew-name{font-size:16px}
+  .crew-row p{font-size:12px;line-height:1.8}
+}
+
+/* ========== 市级感谢信 ========== */
+#s-city{padding-top:58px;padding-bottom:56px}
+.city-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}
+.city-grid figure{
+  position:relative;background:#FBF3E6;padding:5px;border-radius:2px;cursor:pointer;
+  box-shadow:0 10px 26px rgba(43,27,24,.16),0 1px 0 rgba(255,255,255,.8) inset;
+  opacity:0;transform:translateY(12px) scale(.98);transition:.55s cubic-bezier(.2,.75,.3,1)
+}
+.in .city-grid figure{opacity:1;transform:none}
+.city-grid figure:nth-child(1){transition-delay:.06s}
+.city-grid figure:nth-child(2){transition-delay:.13s}
+.city-grid figure:nth-child(3){transition-delay:.2s}
+.city-grid figure:nth-child(4){transition-delay:.27s}
+.city-grid img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;filter:saturate(1.02)}
+.city-grid figcaption{
+  position:absolute;left:5px;right:5px;bottom:5px;padding:2px 0 1px;
+  font-size:9px;letter-spacing:.1em;text-align:center;color:#6E5039;
+  background:rgba(251,243,230,.94)
+}
+.city-seal{display:flex;align-items:center;gap:8px;margin-top:15px;padding-top:12px;
+  border-top:1px dashed rgba(166,43,38,.22)}
+.city-seal b{
+  flex:0 0 auto;width:38px;height:38px;border:1.5px solid rgba(166,43,38,.55);border-radius:50%;
+  color:var(--red);font-family:var(--serif);font-size:11px;line-height:1.05;
+  display:flex;align-items:center;justify-content:center;text-align:center;transform:rotate(-8deg)
+}
+.city-seal span{font-size:11.5px;line-height:1.75;color:var(--ink2)}
+.city-seal span em{font-style:normal;color:var(--red)}
+.city-note{margin-top:12px;font-size:12px;line-height:1.75;color:var(--ink2);letter-spacing:.01em}
+
+/* ========== 志愿者证书 + 校级荣誉 ========== */
+#s-honor{padding-top:72px}
+.cert-swipe{
+  display:flex;gap:10px;overflow-x:auto;margin:22px -26px 0;padding:4px 26px 14px;
+  scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none
+}
+.cert-swipe::-webkit-scrollbar{display:none}
+.cert-swipe figure{
+  flex:0 0 auto;width:172px;background:#F7EEE0;padding:5px 5px 2px;border-radius:2px;
+  box-shadow:0 12px 28px rgba(0,0,0,.45);scroll-snap-align:center;cursor:pointer;margin:0
+}
+.cert-swipe img{display:block;width:100%;height:200px;object-fit:contain;background:#FDF8F0}
+.cert-swipe figcaption{
+  font-size:8.5px;letter-spacing:.08em;color:#7A5A46;text-align:center;
+  padding:3px 0 0;white-space:nowrap
+}
+.cert-tip{margin-top:4px;font-size:10px;letter-spacing:.14em;color:#8A6E56;text-align:right}
+.cert-src{margin-top:10px;font-size:11.5px;line-height:1.8;color:#A98A6E;letter-spacing:.01em}
+.school{margin-top:26px;padding-top:18px;border-top:1px solid rgba(212,164,76,.2)}
+.school-h{
+  font-family:var(--serif);font-size:15px;color:var(--gold);letter-spacing:.06em;
+  display:flex;align-items:center;gap:9px;margin-bottom:12px
+}
+.school-h::after{content:"";flex:1;height:1px;background:rgba(212,164,76,.22)}
+.school-lead{font-size:11.5px;line-height:1.8;color:#9E8065;margin:-4px 0 10px}
+.school-row{display:flex;align-items:baseline;gap:9px;padding:7px 0;font-size:12.5px;line-height:1.7}
+.school-row i{
+  flex:0 0 auto;width:16px;height:16px;line-height:15px;text-align:center;border-radius:2px;
+  background:rgba(212,164,76,.14);border:1px solid rgba(212,164,76,.3);
+  color:var(--gold);font-size:9px;font-style:normal;font-family:var(--serif);transform:translateY(1px)
+}
+.school-row b{color:#E2C9AC;font-weight:400}
+.school-row span{color:#B7977B;font-size:11.5px;margin-left:auto;flex:0 0 auto}
+.school-row span.hl{color:var(--gold);font-size:13px;font-family:var(--serif)}
+
+/* ========== 六词点击 ========== */
+.six .word{cursor:pointer;transition:color .25s,transform .25s;position:relative}
+.six .word.on{color:var(--red);transform:translateY(-2px);background:rgba(166,43,38,.07);border-color:rgba(166,43,38,.65)}
+.six .word.on::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:var(--red);opacity:.5}
+.word-tip{margin-top:22px;min-height:52px;font-size:12.5px;line-height:1.95;color:var(--ink2);
+  border-left:2px solid rgba(166,43,38,.35);padding-left:12px;transition:opacity .25s}
+.word-tip b{color:var(--red);font-weight:600}
+
+/* ========== 三张纸（翻牌） ========== */
+.papers{display:flex;gap:13px;overflow-x:auto;scroll-snap-type:x mandatory;
+  margin:26px -26px 0;padding:4px 34px 10px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.papers::-webkit-scrollbar{display:none}
+.p-card{flex:0 0 72%;max-width:330px;height:348px;perspective:1100px;cursor:pointer;scroll-snap-align:center}
+.p-inner{position:relative;width:100%;height:100%;transform-style:preserve-3d;
+  transition:transform .64s cubic-bezier(.35,.15,.2,1)}
+.p-card.flip .p-inner{transform:rotateY(180deg)}
+.p-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;
+  border-radius:3px;overflow:hidden;display:flex;flex-direction:column;
+  box-shadow:0 16px 36px rgba(0,0,0,.28)}
+.p-back{transform:rotateY(180deg);background:linear-gradient(160deg,#A62B26,#7E1C19);
+  color:#F8EFE2;padding:28px 24px;justify-content:center}
+.p-back .pb-t{font-size:10px;letter-spacing:.28em;color:rgba(255,255,255,.55);margin-bottom:14px}
+.p-back .pb-m{font-family:var(--serif);font-size:20px;line-height:1.7;font-weight:700}
+.p-back .pb-s{margin-top:16px;font-size:12px;line-height:1.95;color:rgba(255,255,255,.78)}
+/* 卡1 国家级 */
+.pf1{background:linear-gradient(150deg,#8E1F1B,#B33A2E 60%,#7A1815);color:#F6E3C6;
+  padding:26px 22px;justify-content:space-between}
+.pf1 .pf-tag{font-size:9.5px;letter-spacing:.3em;color:rgba(246,227,198,.6)}
+.pf1 .pf-big{font-family:var(--serif);font-size:27px;line-height:1.55;font-weight:700}
+.pf1 .pf-sub{font-size:11.5px;line-height:1.9;color:rgba(246,227,198,.82)}
+.pf1 .pf-hint{font-size:9px;letter-spacing:.2em;color:rgba(246,227,198,.45)}
+/* 卡2 介绍信 */
+.pf2{background:#FBF4E7;color:#2B1B18;padding:20px 18px}
+.pf2 .doc-h{text-align:center;font-family:var(--serif);font-size:13.5px;font-weight:700;color:#A62B26;
+  line-height:1.7;padding-bottom:9px;border-bottom:2px solid #A62B26}
+.pf2 .doc-b{margin-top:12px;font-size:9.5px;line-height:1.95;color:#3B2A24;flex:1}
+.pf2 .doc-f{margin-top:10px;font-size:9px;line-height:1.7;text-align:right;color:#6B5242}
+/* 卡3 接收证明 */
+.pf3{background:#F4EBDC}
+.pf3 img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;transform:scale(1.06)}
+.pf3 .pf-tag{position:absolute;left:0;right:0;bottom:0;padding:8px 12px;font-size:9px;letter-spacing:.1em;
+  color:#F6E3C6;background:rgba(28,9,7,.78);z-index:2}
+.p-hint{margin-top:12px;text-align:center;font-size:10px;letter-spacing:.16em;color:var(--ink2);opacity:.75}
+
+/* ========== 横滑条（报道 / 抖音） ========== */
+.strip{display:flex;gap:11px;overflow-x:auto;scroll-snap-type:x mandatory;
+  margin:22px -26px 0;padding:2px 26px 12px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.nw{flex:0 0 178px;scroll-snap-align:start;background:#FBF4E7;border-radius:3px;overflow:hidden;
+  box-shadow:0 10px 24px rgba(0,0,0,.4);cursor:pointer}
+.nw img{display:block;width:100%;height:296px;object-fit:cover;object-position:50% 0}
+.nw .nw-cap{padding:7px 9px;font-size:9px;letter-spacing:.06em;color:#6B5242;background:#FBF4E7}
+.nw .nw-cap b{display:block;color:#A62B26;font-size:9px;font-weight:600;margin-bottom:2px}
+.dyc{flex:0 0 138px;scroll-snap-align:start;border-radius:6px;overflow:hidden;position:relative;
+  box-shadow:0 10px 28px rgba(0,0,0,.55);cursor:pointer;background:#000}
+.dyc img{display:block;width:100%;height:244px;object-fit:cover;object-position:50% 0}
+.dyc .pl{position:absolute;left:8px;bottom:8px;width:26px;height:26px;border-radius:50%;
+  background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;backdrop-filter:blur(4px)}
+.dyc .pl i{width:0;height:0;border-left:7px solid #fff;border-top:5px solid transparent;border-bottom:5px solid transparent;margin-left:2px}
+.strip-cap{margin-top:4px;font-size:11.5px;line-height:1.9;color:#B79A78}
+.strip-cap b{color:var(--gold);font-weight:600}
+#s-news .strip-cap{color:var(--ink2)}
+#s-news .strip-cap b{color:var(--red)}
+#s-news .swipe-note{color:#8A7561}
+#s-news .nw{box-shadow:0 8px 20px rgba(60,30,20,.16);border:1px solid rgba(166,43,38,.1)}
+.swipe-note{display:flex;align-items:center;gap:6px;margin-top:6px;font-size:10px;letter-spacing:.14em;color:#7A5C43}
+.swipe-note span{display:inline-block;animation:nudge 2.4s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}
+
+/* ========== 作品画廊 ========== */
+.kicker.gold{color:var(--gold)}
+.gal-h{font-size:26px;color:#F6EADA;margin-top:8px}
+#s9{padding-top:92px;padding-bottom:76px;
+  background:linear-gradient(180deg,#1C0907 0%,#140705 55%,#100504 100%)}
+.gal{
+  position:relative;width:100vw;margin-left:calc(50% - 50vw);margin-top:22px;
+  padding:12px 0 46px;overflow:hidden;transform:rotate(-3.5deg);
+}
+.gal::before,.gal::after{content:"";position:absolute;top:0;bottom:0;width:46px;z-index:3;pointer-events:none}
+.gal::before{left:0;background:linear-gradient(90deg,#1E0B08 0%,rgba(30,11,8,.75) 45%,rgba(30,11,8,0) 100%)}
+.gal::after{right:0;background:linear-gradient(270deg,#1E0B08 0%,rgba(30,11,8,.75) 45%,rgba(30,11,8,0) 100%)}
+.gal-track{display:flex;gap:9px;width:max-content;padding:0 4px;
+  animation-play-state:paused}
+.gal-track.a{animation:mqL 54s linear infinite}
+.gal-track.b{animation:mqR 66s linear infinite;margin-top:14px}
+#s9.gal-on .gal-track{animation-play-state:running}
+.gal.paused .gal-track{animation-play-state:paused}
+@keyframes mqL{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+@keyframes mqR{from{transform:translate3d(-50%,0,0)}to{transform:translate3d(0,0,0)}}
+.gear{
+  margin:0;flex:0 0 158px;width:158px;transform:rotate(2deg);
+  background:#F7EEDF;border-radius:2px;padding:5px;
+  box-shadow:0 9px 20px rgba(0,0,0,.5);
+  cursor:pointer;
+}
+.gear img{display:block;width:100%;height:112px;object-fit:cover;background:#DCCDB8}
+#s9.gal-on .gear{animation:pop .46s cubic-bezier(.2,.9,.3,1.15) both}
+@keyframes pop{from{opacity:0;transform:rotate(-9deg) translateY(16px)}to{opacity:1;transform:rotate(2deg)}}
+.gear figcaption{padding:5px 1px 1px;font-size:9px;line-height:1.7;color:#6B5242}
+.gear figcaption b{display:block;font-weight:600;color:#A62B26;font-size:9px;letter-spacing:.06em}
+.gal-live{
+  position:absolute;right:11px;bottom:1px;z-index:5;width:147px;margin:0;
+  background:#F7EEDF;padding:5px 5px 0;border-radius:2px;
+  box-shadow:0 14px 30px rgba(0,0,0,.62);transform:rotate(5.5deg);
+}
+.gal-live video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#120705}
+.gal-live figcaption{display:flex;align-items:center;gap:5px;padding:4px 1px 5px;
+  font-size:8px;letter-spacing:.14em;color:#6B5242;line-height:1}
+.gal-live figcaption b{width:4px;height:4px;border-radius:50%;background:#D94A3D;flex:0 0 auto;animation:rec 2.6s ease-out infinite}
+@keyframes rec{0%{box-shadow:0 0 0 0 rgba(217,74,61,.6)}70%{box-shadow:0 0 0 6px rgba(217,74,61,0)}100%{box-shadow:0 0 0 0 rgba(217,74,61,0)}}
+.gal-cap{margin-top:24px;font-size:13px;line-height:2;color:#B79A78}
+.gal-cap em{font-style:normal;color:var(--gold);opacity:.85}
+
+/* ========== 话筒递过去 ========== */
+#s-pass{overflow:hidden;padding-top:80px}
+#s-pass h2{font-size:28px}
+.pass{margin-top:28px}
+.pass-row{
+  display:flex;align-items:baseline;gap:9px;white-space:nowrap;
+  font-family:var(--serif);font-size:21px;line-height:1.55;
+  padding:14px 0;border-bottom:1px solid rgba(166,43,38,.14);
+  opacity:0;transform:translateY(10px);
+}
+.in .pass-row{opacity:1;transform:none;transition:opacity .6s ease,transform .6s ease}
+.pass-row:nth-child(1){border-top:1px solid rgba(166,43,38,.14);transition-delay:.1s}
+.pass-row:nth-child(2){transition-delay:.24s}
+.pass-row:nth-child(3){transition-delay:.38s}
+.pass-row .pf{color:#9C8779}
+.pass-row i{font-style:normal;color:var(--gold);font-size:14px;flex:0 0 auto}
+.pass-row .pt{color:var(--red);font-weight:700}
+.pass-note{margin-top:26px;font-size:13.5px;line-height:2.05;color:var(--ink2)}
+.pass-note p+p{margin-top:13px}
+.pass-note b{color:var(--red);font-weight:600}
+.pass-back{margin-top:22px;padding-top:16px;border-top:1px dashed rgba(166,43,38,.2);
+  font-size:12.5px;color:#8C7466;letter-spacing:.01em}
+.pass-seal{margin:26px 0 0 auto;width:46px;height:46px;border:2px solid rgba(166,43,38,.72);
+  border-radius:3px;color:var(--red);font-family:var(--serif);font-size:23px;
+  display:flex;align-items:center;justify-content:center;transform:rotate(-7deg);opacity:.9;
+  box-shadow:inset 0 0 0 3px rgba(166,43,38,.1)}
+@media(max-width:340px){.pass-row{font-size:19px;gap:6px}}
+
+/* 结尾：链接 + 抖音码 */
+.endcta{margin-top:36px;display:flex;flex-direction:column;align-items:center;gap:24px}
+.cta{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:40px;
+  border:1px solid rgba(212,164,76,.55);color:var(--gold);font-size:13.5px;letter-spacing:.1em;
+  text-decoration:none;transition:background .2s}
+.cta:active{background:rgba(212,164,76,.16)}
+.cta-tip{margin-top:-14px;font-size:10px;letter-spacing:.14em;color:#7A5C43}
+.endqr{display:flex;align-items:center;gap:14px}
+.endqr img{width:104px;height:104px;border-radius:5px;background:#fff;padding:3px;display:block}
+.endqr p{font-size:10.5px;line-height:1.95;color:#8A6B50;text-align:left;letter-spacing:.02em}
+.endqr b{color:#C0A88D;font-weight:400}
+
+/* 大图查看 */
+#lb{position:fixed;inset:0;z-index:90;background:rgba(8,3,2,.97);display:none;
+  flex-direction:column;align-items:center;justify-content:center;padding:22px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:78vh;border-radius:3px;box-shadow:0 24px 70px rgba(0,0,0,.7)}
+#lb .lb-t{margin-top:18px;font-size:12px;letter-spacing:.14em;color:#C0A88D}
+#lb .lb-x{position:absolute;top:26px;right:24px;font-size:12px;color:#8A6B50;letter-spacing:.1em}
+
+/* ========== 作品墙 ========== */
+.bigpic{margin-top:20px;border-radius:6px;overflow:hidden;aspect-ratio:16/10;background:#E7DACA}
+.tri{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:8px}
+.tri div{aspect-ratio:1/1;overflow:hidden;border-radius:4px;background:#E7DACA}
+.tri-cap{margin-top:12px;font-size:12.5px;color:var(--ink2);line-height:1.9}
+
+/* ========== 10 结尾 ========== */
+#s12{justify-content:center;text-align:center;overflow:hidden;background:radial-gradient(100% 60% at 50% 100%,#3A100B 0%,var(--bg) 60%,#0B0403 100%)}
+.endline{font-family:var(--script);font-size:20px;line-height:2.5;color:#F3E6D1;letter-spacing:.02em}
+@media(max-width:389px){.endline{font-size:19px}}
+@media(max-width:365px){.endline{font-size:18px}}
+@media(max-width:330px){.endline{font-size:15.5px}}
+.endline em{font-style:normal;color:var(--gold)}
+.endsign{margin-top:26px;font-size:12px;letter-spacing:.32em;color:#8A6B50}
+.qr{margin-top:44px;display:flex;justify-content:center;gap:26px}
+.qr-box{width:92px}
+.qr-img{width:92px;height:92px;border-radius:6px;background:rgba(246,238,225,.06);display:flex;align-items:center;justify-content:center;
+  color:#B79A78;font-size:10px;text-align:center;line-height:1.5;overflow:hidden;
+  border:1px dashed rgba(212,164,76,.45)}
+.qr-box p{margin-top:8px;font-size:10.5px;color:#8A6B50;letter-spacing:.08em}
+.spark{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.spark i{position:absolute;bottom:-10px;width:3px;height:3px;border-radius:50%;background:var(--gold);
+  box-shadow:0 0 8px rgba(212,164,76,.9);animation:rise linear infinite}
+@keyframes rise{
+  0%{transform:translateY(0) translateX(0);opacity:0}
+  12%{opacity:.9}
+  100%{transform:translateY(-92vh) translateX(var(--dx,10px));opacity:0}
+}
+
+/* 底部提示 */
+/* 声音开关 */
+#snd{position:fixed;right:16px;bottom:18px;z-index:70;width:42px;height:42px;border-radius:50%;
+  background:rgba(26,11,9,.86);border:1px solid rgba(212,164,76,.6);color:var(--gold);
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  box-shadow:0 4px 18px rgba(0,0,0,.35);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px)}
+#snd svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+#snd .eq{display:none;align-items:flex-end;gap:2px;height:15px}
+#snd .eq i{width:2px;background:currentColor;animation:sndeq .85s ease-in-out infinite alternate}
+#snd .eq i:nth-child(2){animation-delay:.2s}
+#snd .eq i:nth-child(3){animation-delay:.4s}
+#snd.on .eq{display:flex}#snd.on .ico{display:none}
+@keyframes sndeq{from{height:4px}to{height:15px}}
+@media(min-width:560px){#snd{right:calc(50% - 260px + 16px)}}
+#sndtoast{position:fixed;left:50%;bottom:74px;transform:translate(-50%,8px);z-index:71;
+  background:rgba(26,11,9,.92);border:1px solid rgba(212,164,76,.45);color:#EAD9BC;
+  font-size:12px;letter-spacing:.04em;padding:8px 14px;border-radius:20px;white-space:nowrap;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s}
+#sndtoast.on{opacity:1;transform:translate(-50%,0)}
+#hint{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:50;
+  font-size:11px;color:#9C7C5E;letter-spacing:.2em;display:flex;flex-direction:column;align-items:center;gap:4px;
+  opacity:0;transition:opacity .5s;pointer-events:none}
+#hint.on{opacity:1}
+#hint b{display:block;width:1px;height:16px;background:linear-gradient(to bottom,transparent,var(--gold));animation:fall 1.8s ease-in-out infinite}
+@keyframes fall{0%,100%{opacity:.2;transform:translateY(-3px)}50%{opacity:1;transform:translateY(3px)}}
+
+/* 视频弹层 */
+#player{position:fixed;inset:0;z-index:99;background:rgba(8,3,2,.94);display:none;
+  align-items:center;justify-content:center;padding:18px}
+#player.on{display:flex}
+#player .box{width:100%;max-width:460px;position:relative}
+#player video{width:100%;border-radius:6px;background:#000;display:block}
+#player .tip{color:#C6AE93;font-size:13px;text-align:center;padding:28px 10px;line-height:1.9}
+#player .close{position:absolute;right:0;top:-38px;color:#C6AE93;font-size:13px;letter-spacing:.1em;cursor:pointer;padding:6px}
+
+/* ========== 故事详情页 ========== */
+#story{
+  position:fixed;inset:0;z-index:88;background:rgba(10,4,3,.55);color:var(--ink);
+  transform:translateY(102%);opacity:0;visibility:hidden;
+  transition:transform .56s cubic-bezier(.22,.78,.25,1),opacity .28s ease,visibility 0s .56s;
+  box-shadow:0 -20px 60px rgba(0,0,0,.5);
+}
+#story.on{transform:none;opacity:1;visibility:visible;
+  transition:transform .56s cubic-bezier(.22,.78,.25,1),opacity .2s ease}
+.st-wrap{height:100%;max-width:520px;margin:0 auto;display:flex;flex-direction:column;position:relative;background:var(--paper)}
+.st-top{
+  flex:0 0 auto;display:flex;align-items:center;justify-content:space-between;
+  padding:15px 22px 13px;border-bottom:1px solid rgba(166,43,38,.14);
+  font-size:10.5px;letter-spacing:.2em;color:#9A7F66;
+  background:linear-gradient(#F8F1E5,#F6EEE1);
+}
+.st-top b{font-family:var(--serif);color:var(--red);font-weight:700;letter-spacing:.1em;font-size:12px}
+.st-x{padding:10px 0 10px 16px;color:#9A7F66;letter-spacing:.12em;cursor:pointer}
+.st-scroll{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:24px 24px 54px}
+.st-era{font-size:10px;letter-spacing:.3em;color:var(--gold);display:flex;align-items:center;gap:9px}
+.st-era::after{content:"";flex:1;height:1px;background:rgba(166,43,38,.18)}
+.st-title{font-family:var(--serif);font-size:25px;line-height:1.6;color:var(--red);margin-top:11px;letter-spacing:.01em;font-weight:700;text-wrap:balance}
+.st-date{margin-top:9px;font-size:11.5px;letter-spacing:.06em;color:#8C6E56;line-height:1.8}
+.st-facts{display:grid;grid-template-columns:1fr 1fr;gap:1px;margin-top:18px;background:rgba(166,43,38,.14);
+  border:1px solid rgba(166,43,38,.14);border-radius:2px;overflow:hidden}
+.st-facts div{background:#FBF5EA;padding:10px 12px}
+.st-facts div:last-child:nth-child(odd){grid-column:1/-1}
+.st-facts b{display:block;font-size:9px;letter-spacing:.16em;font-weight:400;color:#9C7E63}
+.st-facts span{display:block;margin-top:3px;font-size:12.5px;color:var(--ink);line-height:1.6}
+.st-body{margin-top:20px;font-size:14.5px;line-height:2.05;color:#3A2A24;letter-spacing:.01em}
+.st-body p{margin-bottom:15px;text-align:justify}
+.st-body p:first-child{color:#2B1B18}
+.st-quote{
+  margin:22px 0 4px;padding:14px 0 14px 16px;border-left:2px solid var(--red);
+  font-family:var(--serif);font-size:15.5px;line-height:1.9;color:var(--red);
+  background:linear-gradient(90deg,rgba(166,43,38,.05),rgba(166,43,38,0));
+}
+.st-attr{margin-top:7px;font-size:11.5px;letter-spacing:.04em;color:#9C7E63;text-align:right;font-family:var(--sans)}
+.st-tail{margin-top:22px;padding:15px 16px;border-radius:3px;background:#EFE0C9;border:1px dashed rgba(166,43,38,.28)}
+.st-tail b{display:block;font-size:9.5px;letter-spacing:.24em;color:var(--red);font-weight:600;margin-bottom:7px}
+.st-tail p{font-size:13px;line-height:1.95;color:#4A342B}
+.st-nav{display:flex;gap:10px;margin-top:26px}
+.st-next{
+  flex:1;padding:14px 16px;border:1px solid rgba(166,43,38,.3);border-radius:3px;background:transparent;
+  font-family:inherit;font-size:12.5px;letter-spacing:.08em;color:var(--red);cursor:pointer;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:left;
+}
+.st-next:active{background:rgba(166,43,38,.07)}
+.st-next span{font-size:11px;color:#9C7E63;letter-spacing:0;max-width:62%;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.st-foot{margin-top:20px;text-align:center;font-size:10px;letter-spacing:.22em;color:#B39B82}
+@keyframes su{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+#story.anim .st-era,#story.anim .st-title,#story.anim .st-date,#story.anim .st-facts,
+#story.anim .st-body,#story.anim .st-quote,#story.anim .st-tail,#story.anim .st-nav{
+  animation:su .5s cubic-bezier(.2,.75,.3,1) both}
+#story.anim .st-title{animation-delay:.04s}
+#story.anim .st-facts{animation-delay:.1s}
+#story.anim .st-body{animation-delay:.14s}
+#story.anim .st-quote{animation-delay:.2s}
+#story.anim .st-tail{animation-delay:.24s}
+#story.anim .st-nav{animation-delay:.28s}
+
+@media (min-width:560px){
+  #app{box-shadow:0 0 90px rgba(0,0,0,.7)}
+  .star{font-size:92px}
+  .s2line{font-size:30px}
+}
+</style>
+</head>
+<body data-page-node-id="WFGsRByqsSPFJ7V5S7eVAg">
+<div data-page-node-id="vD2vMreE1dfcpSFtrPaQkz" id="app">
+  <div data-page-node-id="mQQhGVVKyjWWRqeZUDLg2g" id="bar"><i data-page-node-id="QtpaxGFk0EziSjRJETjTbD"></i></div>
+
+  <!-- ============ 1 ============ -->
+  <section data-page-node-id="japJgTYJ1oMbQj3e6RKkr1" class="screen dark" id="s1">
+    <div data-page-node-id="PbnxFyhBcKJ3sJaU31goWE" class="bgimg"><img data-page-node-id="eQujgiovTfiW1YqsoefRtu" src="assets/cover/kid-mic.jpg" alt="孩子上台讲解" style="object-position:58% 8%"></div>
+    <div data-page-node-id="t0uOKSusIrHS6uL9tGGAFb" class="inner">
+      <div data-page-node-id="7dE669vEOPKMtH1AdJfvsD" class="star" style="font-size:72px">星火伴学</div>
+      <div data-page-node-id="sQayYTp2RJsWNn8si7DYeM" class="hline"></div>
+      <div data-page-node-id="pdsDZSC1EyueQMutBSdN7C" class="s1-sub">两弹一星精神 · 志愿宣讲</div>
+      <div data-page-node-id="IjOfHpFfJwiYdK8fI8bbjM" class="s1-sub2">湖北大学 · 黄冈罗田 · 2026</div>
+      <div data-page-node-id="xGsDGZLOFqm52JZXUK9EAp" class="enter" onclick="to('s2')">点亮星火 <i data-page-node-id="sizmLGIY2lslAh3wpsKtWB"></i></div>
+    </div>
+  </section>
+
+  <!-- ============ 2 ============ -->
+  <section data-page-node-id="0USOIKyxDhyMF8FBuP12MG" class="screen dark" id="s2">
+    <div data-page-node-id="D0hM67nYjzsUXHhVUzSs43" class="s2line">
+      <span data-page-node-id="7HFi5ggzhzRX2CuKVL0VhE">六十年前，</span><br data-page-node-id="JKoHqRCeyfDv8c8jAUziK9">
+      <span data-page-node-id="1SJL9vzxSaC86ZFZ4zJe1R">一批科研工作者走进戈壁，</span><br data-page-node-id="EbXHugpNufFTEHdmEdgEzh">
+      <span data-page-node-id="5vpUkIZUkclg8KmM5hGoQh">隐去姓名，</span><br data-page-node-id="4Ps4DOys42DnUJPeRE1bYI">
+      <span data-page-node-id="2ZQcnWC9FBWIvHX7F8GDPC">托举起祖国的<em data-page-node-id="e2ajUJt8B7Nro1NRmZZksY">国防事业</em>。</span>
+    </div>
+    <div data-page-node-id="nkcnRnFBsvXyNtQz3qUuMe" class="s2sign rv">1955 — 1970 · 中国</div>
+  </section>
+
+  <!-- ============ 3 ============ -->
+  <section data-page-node-id="OduktqFbKD0xyZCFiNtfgP" class="screen paper" id="s3">
+    <div data-page-node-id="CDc1RhqEr1g6ruxOYEQWwF" class="kicker">什么是“两弹一星”精神</div>
+    <h2 data-page-node-id="rrOWFYJ08RdBM58tf46FsX" class="rv">六句话，<br data-page-node-id="I5NgKqpwIs5u02b1GKpqZ6">铸就民族的精神脊梁。</h2>
+    <div data-page-node-id="I5JVqGNUDM9Tp71ArFrbfp" class="six" id="six">
+      <div data-page-node-id="N67PEbjdsNaIVRHByvDPa9" class="word" data-d="1955 年，钱学森被软禁五年后回到祖国。他说，我的事业在中国。后来，一批科学家放弃国外的一切，回到一穷二白的家，把名字交给了国家。">热爱祖国</div>
+      <div data-page-node-id="PUknBHVOUnQ3jqavEFNrzO" class="word" data-d="邓稼先隐姓埋名 28 年。妻子不知道他在哪、在做什么，只知道他偶尔回来，很瘦，很累，什么也不说。">无私奉献</div>
+      <div data-page-node-id="EOAM5EV840FYKVt9qbPSOj" class="word" data-d="1960 年，苏联撤走专家、带走图纸。中国人用算盘、计算尺和手摇计算机，把那些关键数据一格一格摇了出来。">自力更生</div>
+      <div data-page-node-id="Z52tARKtFX6O6312N10jp8" class="word" data-d="戈壁滩上住帐篷、喝苦水，风沙一起，饭碗里就是半碗沙。没有计算机就用算盘，没有经验就一次次试。">艰苦奋斗</div>
+      <div data-page-node-id="UEqUeCGdpd12FgMcDDrmuG" class="word" data-d="一枚原子弹，26 个部委、20 个省区市、1000 多家单位一起做。没有人先问这事该谁负责，只问自己能做什么。">大力协同</div>
+      <div data-page-node-id="YkYUrmcS0NOrBWfxsHsGND" class="word" data-d="从第一颗原子弹到第一颗氢弹，中国只用了 2 年 8 个月；从第一颗原子弹到第一颗卫星，不到 6 年。">勇于登攀</div>
+    </div>
+    <div data-page-node-id="TPrK0QClkR4b3uF7t7GCVc" class="word-tip" id="wtip">点击词条，查看面向青少年的讲解内容。</div>
+    <p data-page-node-id="vYGP4cw3lxUe4KPkw0wLXP" class="six-foot">1964 年我国第一颗原子弹爆炸成功，1967 年第一颗氢弹试验成功，1970 年第一颗人造地球卫星升空。在外部技术封锁、物资条件极度匮乏的年代，我国科研工作者依靠自主奋斗，完成了这三项举世瞩目的重大成就。</p>
+  </section>
+
+  <!-- ============ 4 ============ -->
+  <section data-page-node-id="cV8NL4SYUtfCziMnVl26hN" class="screen paper" id="s4">
+    <div data-page-node-id="etGPnCA66IitBgNmAzphRe" class="kicker">从决策到巨响</div>
+    <h2 data-page-node-id="tTW0mGnA43rtDLk3AgYKK8" class="rv" style="font-size:26px">十五年，五个历史时刻</h2>
+    <p data-page-node-id="A1eK2CqqX7yArD6Mw0Y75l" class="tl-hint rv">每一个节点背后，都藏着无数日夜的拼搏。<b data-page-node-id="Rtag2RpmmYeO5TPL4YXzMu">点击卡片，读背后的故事。</b></p>
+    <div data-page-node-id="Y5ZX8cxK0LZgk87WdGQDLR" class="tl">
+      <div data-page-node-id="kxm13CyGS6WvCVGUGFnRrn" class="tl-item" data-story="t1" role="button" tabindex="0">
+        <div data-page-node-id="ZItjGcyM4wkjxYCyudd8L1" class="tl-y">1955<small data-page-node-id="ElHfV4pfBlAKJKKca5AMNg">决策</small></div>
+        <div data-page-node-id="8S5zXUfOlnsDDF95uqcrn7" class="tl-t">一块铀矿石摆上会议桌，探测器当场响了起来。</div>
+        <i data-page-node-id="5XDBk052JLf5OGMWn5UDpK" class="fold" aria-hidden="true">查看故事 ›</i>
+      </div>
+      <div data-page-node-id="2Or0NUOTc5gBomCOuTsOye" class="tl-item" data-story="t2" role="button" tabindex="0">
+        <div data-page-node-id="Ztwyty1LK4Eu7p9KRX0c52" class="tl-y">1964.10.16<small data-page-node-id="6MbS0KD12HDhx9LlEpdKun">原子弹</small></div>
+        <div data-page-node-id="FUxuYePeOnFP57uivZNEZH" class="tl-t">第一颗原子弹在 102 米高的铁塔上爆炸成功。</div>
+        <i data-page-node-id="8whswehPsVogQMuOE3rjqI" class="fold" aria-hidden="true">查看故事 ›</i>
+      </div>
+      <div data-page-node-id="C2TgvSfOSfzm5KQm3sSzmP" class="tl-item" data-story="t3" role="button" tabindex="0">
+        <div data-page-node-id="4WWrKf1CZPO33Gb4dje5CL" class="tl-y">1966.10.27<small data-page-node-id="3sV1651vLA7BXP36lszoxE">两弹结合</small></div>
+        <div data-page-node-id="WHtclnCRCmYxiCZLuN2H6d" class="tl-t">导弹飞越国土，九分钟后精准命中目标。</div>
+        <i data-page-node-id="BVwq8MlV2Xe4CRaIqSIyvL" class="fold" aria-hidden="true">查看故事 ›</i>
+      </div>
+      <div data-page-node-id="ePlbwNgiIul4DE3zpTMvIT" class="tl-item" data-story="t4" role="button" tabindex="0">
+        <div data-page-node-id="TMKRnCAt0BmlJYEEGIdIph" class="tl-y">1967.06.17<small data-page-node-id="eZSNASPfu9zpad1ehjvNJg">氢弹</small></div>
+        <div data-page-node-id="v76RzG2JKL8HCNXD2Ieuiz" class="tl-t">从原子弹到氢弹，我国仅用时两年八个月。</div>
+        <i data-page-node-id="KDKRllMXH2b8IQRBnVGaiz" class="fold" aria-hidden="true">查看故事 ›</i>
+      </div>
+      <div data-page-node-id="hpIcXRRoX1whLS3rumPd5m" class="tl-item" data-story="t5" role="button" tabindex="0">
+        <div data-page-node-id="X0NPr1aVgHpEkzTBRtfGTM" class="tl-y">1970.04.24<small data-page-node-id="mhytkjQzav3MHoOWp8Skxj">人造卫星</small></div>
+        <div data-page-node-id="ch2VlFwTgOq0VAm8YygFEi" class="tl-t">21 时 35 分，《东方红》乐曲从太空传回。</div>
+        <i data-page-node-id="DJABY5UjN1F1W5bANAKCvW" class="fold" aria-hidden="true">查看故事 ›</i>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 5 ============ -->
+  <section data-page-node-id="QlMqhSTw6rQRbWvQP9FagC" class="screen dark" id="s5">
+    <div data-page-node-id="tboprXjt0DKlAwKRDBXFFa" class="kicker">他们是谁</div>
+    <h2 data-page-node-id="l0nH7NqzAU8IayD5FfT1j5" class="rv">那些姓名，<br data-page-node-id="1kTQAp9GWpNafDXEsKkP5f">很多年不能对家人诉说。</h2>
+    <div data-page-node-id="I9wyGEyJLfrgFAlo3JsBzF" class="swipe">
+      <div data-page-node-id="nggY8VIrhHBwpzYXJ8amNi" class="pcard" data-story="p1" role="button" tabindex="0">
+        <div data-page-node-id="zj0zQouCGwGtOW8kmOunhP" class="pname">钱学森</div>
+        <div data-page-node-id="cEvSwMgO4tdd0C9Nca1ZG6" class="pdeed">放弃海外优厚待遇，历经险阻回到祖国，牵头开创我国导弹与航天事业。</div>
+        <div data-page-node-id="Dtlvb2HswNdpOFrcBwBF9S" class="seal">1911 — 2009</div>
+        <div data-page-node-id="62v9zC5Q52rl33bvPjq0Mw" class="pgo">看他的故事 <i data-page-node-id="3FxA1ebgsUU04QexpGhwx4">→</i></div>
+      </div>
+      <div data-page-node-id="QwrQAutuPLbAAx5aVRUoGh" class="pcard" data-story="p2" role="button" tabindex="0">
+        <div data-page-node-id="Hrkz7wl1FRE0lDu0wMMJt5" class="pname">邓稼先</div>
+        <div data-page-node-id="dZo9M6IDHF0dSTPPKzb3KB" class="pdeed">隐姓埋名二十八载，为原子弹、氢弹研制作出关键性贡献。</div>
+        <div data-page-node-id="4VbzYUKMGXqFJx3OOIwyM1" class="seal">1924 — 1986</div>
+        <div data-page-node-id="lW28vfjK8FH3NIF9koCaWX" class="pgo">看他的故事 <i data-page-node-id="OziPlXdA3TdKjLgvWTJCHf">→</i></div>
+      </div>
+      <div data-page-node-id="zo9CnUDVkvbcFi0PTMKfeR" class="pcard" data-story="p3" role="button" tabindex="0">
+        <div data-page-node-id="8I99olbPEIO9ZePOk5AgmN" class="pname">郭永怀</div>
+        <div data-page-node-id="AfsUfLQ7TWauamPyldY7WT" class="pdeed">同时深耕核弹、导弹、卫星三大领域，是唯一以烈士身份被追授功勋奖章的科学家。</div>
+        <div data-page-node-id="mgGl4yvtG3SSnbunCVcyb0" class="seal">1909 — 1968</div>
+        <div data-page-node-id="ajSWLF0plD2giovxbhdJvh" class="pgo">看他的故事 <i data-page-node-id="ITK92NqcjLe4801hWXGpmg">→</i></div>
+      </div>
+      <div data-page-node-id="KvnEFiiXmqDNJaO3ejXntY" class="pcard" data-story="p4" role="button" tabindex="0">
+        <div data-page-node-id="GxO833TDdAQyPMO9reJS9Q" class="pname">王淦昌</div>
+        <div data-page-node-id="H2pNx87wTu2VRS6AX8fpwg" class="pdeed">化名“王京”十七年，长期驻守核试验现场，家人始终不知他的工作地点。</div>
+        <div data-page-node-id="LM8w0TB0W1aeq5BmUu86UY" class="seal">1907 — 1998</div>
+        <div data-page-node-id="qinPwKTb5f7JAbqlJBkgxh" class="pgo">看他的故事 <i data-page-node-id="QCLvliSirXEanYe5lCUF0Y">→</i></div>
+      </div>
+      <div data-page-node-id="t44uJUgMNAJz6fDgTZNhWA" class="pcard" data-story="p5" role="button" tabindex="0">
+        <div data-page-node-id="J7iaL3JoEcLwnX5RuS1AKS" class="pname">于　敏</div>
+        <div data-page-node-id="2EmkfPcE3CwK1CXBixEkmJ" class="pdeed">从未出国留学，立足国内完成氢弹理论攻关。</div>
+        <div data-page-node-id="hARwePHN4dnJBDEnHJIz9D" class="seal">1926 — 2019</div>
+        <div data-page-node-id="fCc4Ggxtlh0gYdehktNKX0" class="pgo">看他的故事 <i data-page-node-id="YQ7U2s6e8vE0albfrS1DTY">→</i></div>
+      </div>
+    </div>
+    <div data-page-node-id="MJlvxqRtZT3TdUDJ7yQ0YC" class="swipe-tip2">← 左右滑动，点击查看故事 →</div>
+    <div data-page-node-id="LEOG2x0EA03dqXEAh1tvup" class="place-row">
+      <span data-page-node-id="qmCA4sMVCnEcGdiL7KG49e" class="place">青海 · 原子城</span>
+      <span data-page-node-id="VBXda9PgNRIkhExCm92nhR" class="place">甘肃 · 酒泉</span>
+      <span data-page-node-id="LmSoyuiqE1MC9zew8sKuQ2" class="place">新疆 · 罗布泊</span>
+    </div>
+    <div data-page-node-id="CAhJil8bk0KEs760xqTGHh" class="medal">1999 年，23 位科学家被授予“两弹一星”功勋奖章。其中许多人的身份，直到授奖这一刻才对外公开。</div>
+  </section>
+
+  <!-- ============ 5.5 三张纸 ============ -->
+  <!-- ============ 不只是那五个名字 ============ -->
+  <section class="screen dark" id="s-crew">
+    <div class="kicker">奖章之外</div>
+    <h2 class="rv">23 枚奖章，<br>1000 多家单位。</h2>
+    <div class="crew">
+      <div class="crew-row">
+        <span class="crew-no">01</span>
+        <div class="crew-b">
+          <div class="crew-name">原公浦<span>车工</span></div>
+          <p>原子弹那颗铀球，是他一刀一刀车出来的。<br>最后三刀，凭手感。</p>
+        </div>
+      </div>
+      <div class="crew-row">
+        <span class="crew-no">02</span>
+        <div class="crew-b">
+          <div class="crew-name">王承书<span>物理学家</span></div>
+          <p>三次改行，三次都答“我愿意”。此后三十年，她的名字没有公开出现过。</p>
+        </div>
+      </div>
+      <div class="crew-row">
+        <span class="crew-no">03</span>
+        <div class="crew-b">
+          <div class="crew-name">一群计算员<span>没有留下名字</span></div>
+          <p>没有计算机，就用算盘和手摇计算机，三班倒，把同一组数算了九遍。</p>
+        </div>
+      </div>
+      <div class="crew-row">
+        <span class="crew-no">04</span>
+        <div class="crew-b">
+          <div class="crew-name">上千家协作单位<span>26 个部委 · 20 个省区市</span></div>
+          <p>很多人到退休，家里人都不知道他这辈子做过什么。</p>
+        </div>
+      </div>
+    </div>
+    <p class="crew-tail"><em>“大力协同”</em>这四个字，写的就是他们。</p>
+  </section>
+
+  <section data-page-node-id="8Pi0mwgOgJmSzLv6NOdRxC" class="screen paper" id="s-paper">
+    <div data-page-node-id="WjOqqG9kEteDBX5uic1pL0" class="kicker">17 个实践点位</div>
+    <h2 data-page-node-id="JFX7nO2CZ4jauhhW4HhKBO" class="rv">三份文件，<br data-page-node-id="1fRQltQOiP8LkS7CGAgv3Y">筑牢实践落地基础。</h2>
+    <div data-page-node-id="yv8UmxmaDCzHHYEg4kRA7i" class="papers">
+      <div data-page-node-id="jZb7G1F4cKbXxebesEuwRH" class="p-card">
+        <div data-page-node-id="Z7siWaJVDyDfaTL0RbkyDj" class="p-inner">
+          <div data-page-node-id="OJeMmgWpg3zZtkYugpxAdx" class="p-face pf1">
+            <div data-page-node-id="uXkLcfLR2PqbCJbbv7HuDc" class="pf-tag">2026 · 国家级</div>
+            <div data-page-node-id="Vs9ZNP3JSjBi0A0VqFnoAN">
+              <div data-page-node-id="F7wseHtV7BvQnPLlQEVGAP" class="pf-big">全国大学生<br data-page-node-id="WOf5CT1JHWslY2AKwcMzHA">“两弹一星”精神<br data-page-node-id="gEvoa9861MarAuMuy4b1PY">志愿宣讲团</div>
+              <div data-page-node-id="YoG2whtgU2OllfnlzAZ37R" class="pf-sub" style="margin-top:14px">入选团队<br data-page-node-id="wAF3BYg27OHlRa1hq1alPz">湖北大学新闻传播学院</div>
+            </div>
+            <div data-page-node-id="jLw1C9K5reXGUOuJArMUhI" class="pf-hint">点一下，翻过来 ▸</div>
+          </div>
+          <div data-page-node-id="qEKydAHXYhHRfQOed6vRBB" class="p-face p-back">
+            <div data-page-node-id="spcn7th6FA85ch0FQjD3tP" class="pb-t">第一份文件</div>
+            <div data-page-node-id="a8dBxl7ayMjC5Ac6kTloQG" class="pb-m">明确实践价值<br data-page-node-id="fOvjEngAKZYEMQet6CVJHv">与立项依据</div>
+            <div data-page-node-id="Uxk99oE6WTTs5k8C1MPQDh" class="pb-s">经全国申报、层层遴选，我院团队成功入选国家级志愿宣讲团，明确了本次实践的目标与意义。</div>
+          </div>
+        </div>
+      </div>
+
+      <div data-page-node-id="516WxKcN1lFdWzI1Y8aHjW" class="p-card">
+        <div data-page-node-id="pVN2IsDLsemkZTw0IstWoS" class="p-inner">
+          <div data-page-node-id="yMXGEE9i4Ag94qYC1Cyubb" class="p-face pf2">
+            <div data-page-node-id="oaB9vWBM3vBHjB72FhOzxx" class="doc-h">2026 年全国大学生“两弹一星”精神<br data-page-node-id="BVri39aLQKc7dt8WXs1QZt">志愿宣讲介绍信</div>
+            <div data-page-node-id="ItHeggCLHYuIcxGwpoLo6D" class="doc-b">共青团罗田县委：<br data-page-node-id="eJW4yxNKQUR5jrsQ1ElV8L">　　为弘扬“热爱祖国、无私奉献，自力更生、艰苦奋斗，大力协同、勇于登攀”的“两弹一星”精神，我校新闻传播学院“两弹一星”融媒宣讲团拟于 2026 年 7—8 月暑期实践期间，在贵单位辖区开展“两弹一星”精神志愿宣讲活动。恳请贵单位予以接洽并提供必要支持为盼！</div>
+            <div data-page-node-id="ysl6hHxasrqIUuXFitg708" class="doc-f">共青团湖北大学委员会<br data-page-node-id="YQZ48g3007Urb6mBlGQNBe">2026 年 5 月 27 日</div>
+          </div>
+          <div data-page-node-id="okH5RYxAmYpCrkWdpmTeEm" class="p-face p-back">
+            <div data-page-node-id="aIic98EXHUdWPB3vF6uSLx" class="pb-t">第二份文件</div>
+            <div data-page-node-id="OxeaCO56QeEDEjDlPNvRm2" class="pb-m">打通基层<br data-page-node-id="N9yI00pQAPLkTYOck5wjSB">落地渠道</div>
+            <div data-page-node-id="sC6OMFQqVAaGld0UvHhSyL" class="pb-s">县委开了介绍信，社区才认这批学生。没有这张纸，我们连门都敲不开。</div>
+          </div>
+        </div>
+      </div>
+
+      <div data-page-node-id="iHX4U8eucoewZzbT8KIwGw" class="p-card">
+        <div data-page-node-id="2CE9LrpF4xalCBk63Cv42i" class="p-inner">
+          <div data-page-node-id="2MflL8sCDdUKLhA6LlEOvB" class="p-face pf3">
+            <img data-page-node-id="kTRaMECHTZLPcsLD1BMjvy" src="assets/accept/A1.jpg" alt="社区接收证明">
+            <div data-page-node-id="JLXpDArZtb1FQ6fGTXNsoz" class="pf-tag">合家畈社区居委会 · 接收证明</div>
+          </div>
+          <div data-page-node-id="eJOEjUfqvWa23uNV0H891P" class="p-face p-back">
+            <div data-page-node-id="EuDRiQBMO9eqzkBqxuB8wI" class="pb-t">第三份文件</div>
+            <div data-page-node-id="fkjGWvOs7Dy0utS44MqAtL" class="pb-m">落实安全<br data-page-node-id="5oMvLIaYDGGhtZCFa8BHa7">保障责任</div>
+            <div data-page-node-id="jWqwcp4xOK3HjGR0mjmGRt" class="pb-s">社区提前盖章，等于替我们的安全担了责。孩子交到我们手上，是有人签过字的。</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div data-page-node-id="BGh5KCjx4AhHGfC1AlFL6r" class="p-hint">← 左右滑动看三张，点一下翻面 →</div>
+    <p data-page-node-id="7BKzQi3GfDQud6Gk0VCP5a" class="lead" style="margin-top:14px">项目形成“国家级宣讲团—校团委—团县委—社区”四级联动机制，所有服务点位由基层统筹对接安排，全套手续齐全，保障活动规范、安全落地。</p>
+  </section>
+
+  <!-- ============ 6 ============ -->
+  <section data-page-node-id="oiNIqDIZHYbDF2gRlGjBPh" class="screen dark" id="s6">
+    <div data-page-node-id="EcDaQDRpofUXaGwbGdGwV4" class="kicker">现在，换我们讲</div>
+    <h2 data-page-node-id="eQ1Rk98DEpkgwFWZ4vQ3pi" class="rv">我们回到了罗田</h2>
+    <div data-page-node-id="XaYOht59XRq1zVwqL5gD2G" class="gdate">2026.07.13 — 07.30 · 湖北黄冈罗田县凤山镇</div>
+    <div data-page-node-id="1DOh9ZLCPC7iugGsFt1HPf" class="grid6">
+      <div data-page-node-id="Gd4kfcHrslJDwnQUCn0Pg5"><div data-page-node-id="o6Rs6LQ0378JfCnzrzAhfl" class="num" data-n="18">0</div><div data-page-node-id="xCHfBjNQ3fVOf6Vh45wp7s" class="numlab">天</div></div>
+      <div data-page-node-id="yDGVnU4L2nR7i1k9EoLqu2"><div data-page-node-id="86Dp2lZ8hHCWV3bdeCyyJD" class="num" data-n="17">0</div><div data-page-node-id="8McnwenRnio9oHlMuIbAqi" class="numlab">个点位</div></div>
+      <div data-page-node-id="qSco0xyBxyWZHzPz2Mq1Ng"><div data-page-node-id="cZ4wnsX7Hf5P30U7ENXYkt" class="num" data-n="20">0</div><div data-page-node-id="c9gDi0zfTwngfFST5tFuct" class="numlab">名队员</div></div>
+      <div data-page-node-id="Qp3mpV1KaZ4EDsWfQD7S5G"><div data-page-node-id="fEeG5RfhJHovR8w97mJD5H" class="num" data-n="12">0</div><div data-page-node-id="aah3pnboKBWblCkIXG6FDY" class="numlab">个院系</div></div>
+      <div data-page-node-id="XeOKwy1WOIbtO1GaDmpSK3"><div data-page-node-id="KEn2QFbkBHLNTgesWL6nAp" class="num" data-n="1000" data-suffix="+">0</div><div data-page-node-id="iAMmNMbHjEDyAGs9MragZM" class="numlab">名学生</div></div>
+      <div data-page-node-id="hmtNgOxPfitsAl2oMExIo1"><div data-page-node-id="MqBVOfOlrcHwpAxF6Y9uH1" class="num" data-n="42">0</div><div data-page-node-id="G9f8Zf83LuC0qvSVQEo9FX" class="numlab">篇报道</div></div>
+    </div>
+    <div data-page-node-id="iE0G0hjLeUjU3DrnwxUkJ4" class="gshot">
+      <img data-page-node-id="QMd6BzJ9PbN2hC7Rsobq1H" src="assets/cover/team.jpg" alt="星火伴学团队合影" style="object-position:50% 46%">
+      <div data-page-node-id="rEDCxbtnpFKvxTXcm5KHjx" class="gshot-sub"><img data-page-node-id="Yt1Me6usRAiplzsPr0nFNr" src="assets/cover/group.jpg" alt="皇庙岗社区合影" style="object-position:50% 34%"></div>
+    </div>
+    <div data-page-node-id="ammxwGxKd2ZLCKhJEX4xZK" class="gshot-cap"><span data-page-node-id="x7xrWRXeKBQNRsNAvDMvkp">湖北大学 · 星火伴学</span></div>
+  </section>
+
+  <!-- ============ 7 ============ -->
+  <section data-page-node-id="bZZ7PpN4Bc2elcVF3ExMKT" class="screen paper" id="s7">
+    <div data-page-node-id="ejp6DtHTiGMAAlZkWErC4N" class="kicker">我们的宣讲方式</div>
+    <h2 data-page-node-id="ghKsm3WabAuG52CjKZPVgM" class="rv">拒绝单向念稿，<br data-page-node-id="3iZwWvhOn5jYgCxBF1IAOC">引导孩子主动表达。</h2>
+    <div data-page-node-id="7T3unk0DIjKhvdWw8Vny8U" class="steps">
+      <div data-page-node-id="YDMoZP8ucDAUtfw3pGUYuP" class="step">
+        <span data-page-node-id="r5Ph4Mw1k9nOBjVyebIJqd" class="dot">一</span>
+        <div data-page-node-id="suPbC18MZ0bKypRbjbBpYo" class="st-h">聆听故事</div>
+        <div data-page-node-id="QFm9anD0ZJhYsIwFVCLJEh" class="st-d">把宏大历史转化为通俗故事，讲述戈壁科研人员的生活条件、科研困境与默默奉献的经历。</div>
+        <div data-page-node-id="OLqQxqkKnUZmQWkrCYPy66" class="st-pic"><div data-page-node-id="31vkHSnzSoo49QdEvBE9YA"><img data-page-node-id="U9cEReZRcebOd50iPtHxJ4" src="assets/scenes/class2.jpg" alt=""></div><div data-page-node-id="EaejdVNnK8PlKeHsBzmYJO"><img data-page-node-id="dmnj4lMgOimJpmW0lwkvpW" src="assets/scenes/focus.jpg" alt=""></div><div data-page-node-id="FLFAUDURp3zeAHuBlXJhZi"><img data-page-node-id="YFRwDBZ3KgYFWwx6HFm6DV" src="assets/scenes/raise.jpg" alt=""></div></div>
+      </div>
+      <div data-page-node-id="EUCQUVe4VWymp0fOLYgql7" class="step">
+        <span data-page-node-id="5qKDFAYjOGNQmYVtPJArG4" class="dot">二</span>
+        <div data-page-node-id="FdqxMT7zcsaSKfZVAaa9Xr" class="st-h">动手创作</div>
+        <div data-page-node-id="4eOuIyXYJOTxCCaSHPnMJu" class="st-d">黏土制作火箭、剪纸模拟卫星、绘画描绘蘑菇云，把“自力更生”的精神，变成孩子们可以亲手触摸、动手创作的作品。</div>
+        <div data-page-node-id="bADogpzmg6RDMiDrFLgcVA" class="st-pic"><div data-page-node-id="HEXEwFaEdFQDDRxn1jjiK5"><img data-page-node-id="70ebYxJplQ0ru4nOVuL7KH" src="assets/scenes/clay.jpg" alt=""></div><div data-page-node-id="usQSOIyw9sj9IEaPbvDDmZ"><img data-page-node-id="b8Oc5Tsh8jp48P6jwnNcOn" src="assets/scenes/handcraft.jpg" alt=""></div></div>
+      </div>
+      <div data-page-node-id="xPYgUDdkm2pTpz62zRXjW5" class="step">
+        <span data-page-node-id="pkSb2kDTAmAvWEtBCaXayq" class="dot">三</span>
+        <div data-page-node-id="prOp6NqFPVLxPFAzu585qN" class="st-h">上台分享</div>
+        <div data-page-node-id="d5OHuiMaftvGDOooEx8NsC" class="st-d">鼓励每一位孩子上台讲述所学内容，从被动听课转变为主动输出。</div>
+        <div data-page-node-id="xKBTTcmOljlOFTqsbV9Mwc" class="st-pic"><div data-page-node-id="PE1XpZcsi33w0p7ChVnUxF"><img data-page-node-id="BWCVV6YowumkJ4gC2LUpnI" src="assets/cover/kid-mic.jpg" alt=""></div><div data-page-node-id="ShnhWKfaECeGJ7SH4L8jQD"><img data-page-node-id="8QDphjDfGFfKNZsGmGGDmu" src="assets/scenes/class-hall.jpg" alt=""></div></div>
+      </div>
+      <div data-page-node-id="z1wEMqKbqfFH16zkXmw6f8" class="step">
+        <span data-page-node-id="eXpPvIEZKtXdsgqJzRKRV7" class="dot">四</span>
+        <div data-page-node-id="H9UvdkLDDOaiLATY5jeE5y" class="st-h">留存资源</div>
+        <div data-page-node-id="Uj5L8IjuEHACSHWpS7u827" class="st-d">向社区留存完整课程包，孩子写下的感悟卡片交由家长保存，让宣讲留下可复用的教学资源。</div>
+        <div data-page-node-id="kLP2TdXbheZVvTxG1XiQ9h" class="st-pic single"><div data-page-node-id="QZZ2OTCUqraBJtqsQz9xi1"><img data-page-node-id="llpaX3KuDyfteEstVAVL9T" src="assets/scenes/writing.jpg" alt="志愿者陪孩子写卡片" style="object-position:50% 45%"></div></div>
+      </div>
+    </div>
+    <div data-page-node-id="MFwRe1TpTNCsHCE73JIkyu" class="vbtn" onclick="playVideo('assets/video/clip-class.mp4','课堂实录')">
+      <span data-page-node-id="BHM3ZZxgu1BAkjVEDP4wJs" class="play"><i data-page-node-id="9aMxocfKEXLPBVYXyRV6FH"></i></span> 观看课堂实录
+    </div>
+  </section>
+
+  <!-- ============ 8 ============ -->
+  <section data-page-node-id="wLkL1dljSyOHFVCtU8lEy6" class="screen dark" id="s8">
+    <div data-page-node-id="nRZMBFNse8PleZFqGH88G7" class="hero-img"><img data-page-node-id="170sLKGHnjxahGAV8Hm29l" src="assets/cover/kid-card-a.jpg" alt="孩子举着自己写的卡片" style="object-position:50% 40%"></div>
+    <div data-page-node-id="bDAoKTWzgJcJUbc6GRmLtZ" class="kicker" style="margin-top:-18px">孩子们写下的心声</div>
+    <div data-page-node-id="1TyYpv0IktaXsThWu16Ujp" class="quotes">
+      <div data-page-node-id="4OBFNteJzlAqfcfWTL4hrZ" class="q rv"><p data-page-node-id="6ACrs9rPoghCmWgwPUYa3P">希望，可以再见一面。</p><span data-page-node-id="Ve1F4JXDKcSpgSVGeJlRzu">—— 一张卡片上，简单的一句</span></div>
+      <div data-page-node-id="S5iBIaE17sbrKaysiIRlvr" class="q rv"><p data-page-node-id="8ObmC8gRHPgq8ciCRqzFRY">感谢你们用自己暑假的时间为我们上课，希望我们下次还能再见面。</p><span data-page-node-id="Jciew5ODFhq4Vxxcp7Y7P8">—— 凤山镇 · 三年级</span></div>
+      <div data-page-node-id="Ow2xVqLUWmGrqaQlAlSMux" class="q rv"><p data-page-node-id="xVA7QVCp2M0CWvy6EEEHoq">老师，你每天陪伴着我们学习成长。你辛苦的付出，一定会取得好的成就。</p><span data-page-node-id="XzL55IhNe4NgEgmAdIlLt9">—— 凤山镇 · 四年级</span></div>
+    </div>
+    <div data-page-node-id="getEPDre3oWn0kq36e1AYC" class="vbtn" onclick="playVideo('assets/video/clip-recite.mp4','孩子朗诵')" style="margin-top:24px;background:rgba(212,164,76,.12);color:var(--gold);border:1px solid rgba(212,164,76,.4);box-shadow:none">
+      <span data-page-node-id="8RgQY45IRacM0wbrHPQAPk" class="play" style="background:rgba(212,164,76,.25)"><i data-page-node-id="hBQeBzbtLFEKv7KfC60sik"></i></span> 收听孩子朗读片段
+    </div>
+  </section>
+
+  <!-- ============ 9 ============ -->
+  <section data-page-node-id="VG06GB0WviFIvxFsqIdNMi" class="screen dark" id="s9">
+    <div data-page-node-id="ZKALOPj0P4AQm7ogQicV0B" class="kicker gold">他们做的东西</div>
+    <h2 data-page-node-id="vAQce1i6mGCM2ACyvkxgtQ" class="rv gal-h">一桌火箭，<br data-page-node-id="AjLb2WpL18XDr4QJxcZOkm">满室奇思妙想。</h2>
+    <div data-page-node-id="SmQIOmoI1WMzEwdcMAimDr" class="gal">
+      <div data-page-node-id="rlXzRblQmVKpPLSWInL8JZ" class="gal-track a" id="ga"></div>
+      <div data-page-node-id="bJ8ICU9r6dE8Hh1wlVvwXx" class="gal-track b" id="gb"></div>
+      <figure data-page-node-id="mjq7YYSvJ6BIFbImcpiDDx" class="gal-live">
+        <video data-page-node-id="oEaiVhP1ROoGJKIeHRaL1e" id="livev" src="assets/video/loop-craft.mp4" poster="assets/video/loop-craft.jpg" muted="" loop="" playsinline="" preload="none" disablepictureinpicture="" aria-label="孩子作画现场"></video>
+        <figcaption data-page-node-id="V1HNF1cXRGKnPDlxJF0nhC"><b data-page-node-id="NlEsbS6C0lHVVGAEOmKhwt"></b>实践现场 · 罗田</figcaption>
+      </figure>
+    </div>
+    <p data-page-node-id="UwN6itKw3gKVhCldcYAtFx" class="gal-cap">捏塑、剪纸、绘画，材料不同，讲的是同一段往事。<br data-page-node-id="oFGgXv0z9ypFNfeNDt6tQf"><em data-page-node-id="yxTWGYITkKVo1GbSBscjMX">点击图片查看大图。</em></p>
+    <div data-page-node-id="RsLoJb5GgBsG4mWgGIKlyF" class="vbtn" onclick="playVideo('assets/video/clip-cards.mp4','孩子的作品')">
+      <span data-page-node-id="QlXitB1AvAQT8EpWZIdSFv" class="play"><i data-page-node-id="n2ZbhVV6N5eyHIQ301LxnF"></i></span> 查看创作现场
+    </div>
+  </section>
+
+  <!-- ============ 10 ============ -->
+  <section data-page-node-id="vGCFcDbqNHeaoOtXPGse2I" class="screen paper" id="s10">
+    <div data-page-node-id="LbXlGftrFowxGoFDl6GFpX" class="kicker">实践成效</div>
+    <h2 data-page-node-id="Yg7RbZS04s0yKeK3O3zkqg" class="rv">17 个服务点位，<br data-page-node-id="xXhtn97nX48rueRabY50fx">收获 17 封表扬信。</h2>
+    <div data-page-node-id="gPT9a7R75pEcVuShqwHYhG" class="wall" id="wall"></div>
+    <div data-page-node-id="HlEGXJB3dCUAs36WBlGIrP" class="wallcap"><span data-page-node-id="i6Mq7WQOBayQ7wUQ2SFlUl">凤山镇各社区居委会 · 2026.07 · 部分展示</span><span data-page-node-id="EnSnCLI90JAJU0STnlqUmC">市级感谢信 4 封 ↓</span></div>
+
+    <div data-page-node-id="NQlu76r46q3j0ADdug8MCq" class="sub-h">同步开展问卷调研</div>
+    <div data-page-node-id="XGyDWJGnZ1GQLik4rctUXE" class="tri" style="margin-top:14px">
+      <div data-page-node-id="Yw8USPdJJSaEfPLAnYfdPp"><img data-page-node-id="U0o7TrgNLXCvvHQ53t9CiQ" src="assets/survey/paper1.jpg" alt="问卷" loading="lazy"></div>
+      <div data-page-node-id="65zzjj8kX9Du2LkmHpujpw" style="grid-column:span 2"><img data-page-node-id="kFN4dNZ7TRlKCHjyv8pP71" src="assets/survey/paper2.jpg" alt="问卷" loading="lazy" style="object-position:50% 30%"></div>
+    </div>
+    <p data-page-node-id="Px7zbhu3qxfWFsDTaHVikS" class="tri-cap">问卷设置前后测与开放题。根据活动前后问卷调研结果来看，孩子们不仅记住了历史知识，更体会到当年自主攻关的艰辛，发自内心感受到祖国建设的力量，相关内容整理形成两万余字实践调研报告。</p>
+  </section>
+
+  <!-- ============ 市级感谢信 ============ -->
+  <section class="screen paper" id="s-city">
+    <div class="kicker">市级联合感谢信</div>
+    <h2 class="rv">四家单位联署的 4 封。</h2>
+    <div class="city-grid" id="cityGrid"></div>
+    <div class="city-seal">
+      <b>四<br>章</b>
+      <span>共青团黄冈市委 · 黄冈市学联 · 黄冈市志愿者协会 · 黄冈市少工委　<em>2026 年 9 月联署</em></span>
+    </div>
+    <p class="city-note">本次实践纳入黄冈市 2026 年“爱心托管班”志愿服务。我们不追求宣讲场次的简单叠加，而是希望陪伴孩子们完成一段有温度的成长学习。</p>
+  </section>
+
+  <!-- ============ 志愿者证书 + 校级荣誉 ============ -->
+  <section class="screen dark" id="s-honor">
+    <div class="kicker">证书与荣誉</div>
+    <h2 class="rv">7 份志愿者证书，<br>3 项校级实践荣誉。</h2>
+    <div class="cert-swipe" id="certSwipe"></div>
+    <div class="cert-tip">← 左右滑动，共 7 张 →</div>
+    <p class="cert-src">均由社区居委会颁发：4 份优秀志愿者、3 份服务证书。</p>
+    <div class="school">
+      <div class="school-h">校级荣誉</div>
+      <div class="school-row"><i>1</i><b>湖北大学暑期社会实践</b><span class="hl">校级二等奖</span></div>
+      <div class="school-row"><i>2</i><b>2026 年度优秀实践团队</b><span class="hl">校级</span></div>
+      <div class="school-row"><i>3</i><b>校“优秀志愿者”</b><span class="hl">2 人</span></div>
+    </div>
+  </section>
+
+  <!-- ============ 11 ============ -->
+  <section data-page-node-id="B9xwe5Ws6yoHt5SHFC7WVe" class="screen dark" id="s11">
+    <div data-page-node-id="lKa2S2QO1I6gzl97Wriy0n" class="kicker">宣传传播成果</div>
+    <h2 data-page-node-id="g0CXFmqDkPxYXTWiDbnylJ" class="rv">42 篇各级媒体报道。</h2>
+    <div data-page-node-id="IS5viURZlaA0BMHF9i3VjN" class="bars" style="margin-top:26px">
+      <div data-page-node-id="WKetwOrOvAXeF68pXOEbfr" class="bar-row"><b data-page-node-id="lVoOVBD8x6Xux8zD6FvrR3">国家级</b><div data-page-node-id="lw6civvzTWFvHquSYL4i0W" class="bar-track"><div data-page-node-id="C9F920P7COnjTaGrPYpxIM" class="bar-fill" data-w="12"></div></div><i data-page-node-id="VSx8KhiWlY2bHRSQEfon7W">5</i></div>
+      <div data-page-node-id="Qd0nnd6b3XASRG7FraO4DE" class="bar-row"><b data-page-node-id="i5Gg0eGIDItFoWynBnIZC4">省　级</b><div data-page-node-id="lxXz99EW33wLsgHAOKTBST" class="bar-track"><div data-page-node-id="lEuyoS9OdqZXVHtm8I46Au" class="bar-fill" data-w="31"></div></div><i data-page-node-id="tfG11Nv8Fv18nh7AY25pyk">13</i></div>
+      <div data-page-node-id="uuv0hkCNykLYPMYryfmTsM" class="bar-row"><b data-page-node-id="Cc26oaGam54qGGhH469kEt">县　级</b><div data-page-node-id="EmjHBoXIfNcf3tBbJNmFj4" class="bar-track"><div data-page-node-id="UvpEJLKGCewD2yJyk8aMiN" class="bar-fill" data-w="14"></div></div><i data-page-node-id="HzZxusghSrIpds6a1AwdW2">6</i></div>
+      <div data-page-node-id="qGSaqjhWDuN37Pn2L7GgjG" class="bar-row"><b data-page-node-id="hFgQZ1fatU6GpZwIY1HECX">社　区</b><div data-page-node-id="pm3LZi1DfxWFJ2LsRkkSK0" class="bar-track"><div data-page-node-id="RhcRFK73gP911LuZJ2hE6b" class="bar-fill" data-w="40"></div></div><i data-page-node-id="O496xYKw9LD3oEAX9eOauq">17</i></div>
+      <div data-page-node-id="tPl36hFoaCmiU83K7qShO9" class="bar-row"><b data-page-node-id="ZOm54LxQWFSMLcMIaD3nWU">校　级</b><div data-page-node-id="6njxDV3LDojZXwYbLu7x1x" class="bar-track"><div data-page-node-id="NYyexw2HZ3NaDsgDXL36UK" class="bar-fill" data-w="3"></div></div><i data-page-node-id="4Br3LqNTYRnWKSE9qHo3GL">1</i></div>
+    </div>
+    <p data-page-node-id="9h2tFGmjoCHgWzFCyfa2zb" class="note">中华网、中国日报网、中国青年网等国家级媒体 5 篇；湖北日报、长江网、极目新闻等省级媒体 13 篇。</p>
+  </section>
+
+  <!-- ============ 11.5 报道墙 ============ -->
+  <section data-page-node-id="C320sGHu8vXgWB5lCVupNo" class="screen paper" id="s-news">
+    <div data-page-node-id="o8uZQM290RiBTe53xfagdC" class="kicker">媒体报道原文</div>
+    <h2 data-page-node-id="Yk29LxAO1QMqNFmbAnd0W9" class="rv">8 篇原文，<br data-page-node-id="SgIXcTRHN72rXgmbD2BOP8">来自 42 篇报道。</h2>
+    <div data-page-node-id="iIORBJswgxFVDlk7OozblT" class="strip">
+      <div data-page-node-id="tcKfgiEv3eGyg0H4LJU2gv" class="nw"><img data-page-node-id="95PgONzbD2qBvcOcH2GfQg" loading="lazy" src="assets/press/news1.jpg" alt="报道截图"><div data-page-node-id="9ASd5njiX63HxCcG0Dt5Ls" class="nw-cap"><b data-page-node-id="o0NMmPrWv0CrbVuDjLTSx9">原文 01</b>报道截图</div></div>
+      <div data-page-node-id="tCNbGeUaA6OtGgskYipDol" class="nw"><img data-page-node-id="IvgzdbWTCCudvvZoQcmPUq" loading="lazy" src="assets/press/news2.jpg" alt="报道截图"><div data-page-node-id="AaNAH0pgBKCq1yVCi4yJS4" class="nw-cap"><b data-page-node-id="68qlNSWN3Xfb0l5GnM8JH5">原文 02</b>报道截图</div></div>
+      <div data-page-node-id="Q65GPSaDI9t4yIbKGp2MD8" class="nw"><img data-page-node-id="PU0bcu8RJgdUVvCSzouXSB" loading="lazy" src="assets/press/news3.jpg" alt="报道截图"><div data-page-node-id="JPAIADclaNsde9lrarD8u1" class="nw-cap"><b data-page-node-id="3Vwb0qRJ0rbeh8xS0cWYsp">原文 03</b>报道截图</div></div>
+      <div data-page-node-id="Xqh2tUv7H4c7ygkQpJHJOY" class="nw"><img data-page-node-id="PElYrbgHAYasCRYUB0RTgY" loading="lazy" src="assets/press/news4.jpg" alt="报道截图"><div data-page-node-id="3QEEWVdILfaq4uVkpspckI" class="nw-cap"><b data-page-node-id="TDWx5fALkDJ4ZoQoaBMlmW">原文 04</b>报道截图</div></div>
+      <div data-page-node-id="yr4qxFHctYRu4bCOnkWMWg" class="nw"><img data-page-node-id="UpwnFdE9d52D30FR3tXgAI" loading="lazy" src="assets/press/news5.jpg" alt="报道截图"><div data-page-node-id="TscEHZNUZSIraRGzR58fkp" class="nw-cap"><b data-page-node-id="2LmTHgmBnUDv9ymyZRCk8V">原文 05</b>报道截图</div></div>
+      <div data-page-node-id="eOgvLvy6ZsP74CRliDivui" class="nw"><img data-page-node-id="0HktQG3onVPweDinFW65Nh" loading="lazy" src="assets/press/news6.jpg" alt="报道截图"><div data-page-node-id="wmlEeNhoE3GPlpiqxsMrp0" class="nw-cap"><b data-page-node-id="RSeo3zRoIaSg5CJFXWjqBT">原文 06</b>报道截图</div></div>
+      <div data-page-node-id="uLHSiwQtzr6TDfXuEF2Wh8" class="nw"><img data-page-node-id="0EjqZZN0H55JS6Ok8XQPqu" loading="lazy" src="assets/press/news7.jpg" alt="报道截图"><div data-page-node-id="zioh5YdyFx9ACwQtDOSmXQ" class="nw-cap"><b data-page-node-id="rANJibanuUEb50xNgb2XmS">原文 07</b>报道截图</div></div>
+      <div data-page-node-id="14fOdfKnIC1vsClv0rmwW5" class="nw"><img data-page-node-id="jPM0AV4huJu6kuGdM4BBhL" loading="lazy" src="assets/press/news8.jpg" alt="报道截图"><div data-page-node-id="mtGBwdK71lSRrlrXMFiNFn" class="nw-cap"><b data-page-node-id="2XbWG1SO6N9eGgqLZTmOdc">原文 08</b>报道截图</div></div>
+    </div>
+    <div data-page-node-id="XWjwe16sOujWN1bUxv0VvB" class="swipe-note"><span data-page-node-id="Xw9jBckRAhElnWi6ULBuOQ">→</span> 左右滑动</div>
+    <p data-page-node-id="wiGq3nYCwJKZjd2zxhFRBt" class="strip-cap">覆盖国家级、省级、县级、社区、校园五类媒体渠道，累计 <b data-page-node-id="4Krblyo9WKGxh6lTFrZmUJ">42 篇</b>报道。</p>
+  </section>
+
+  <!-- ============ 11.6 抖音墙 ============ -->
+  <section data-page-node-id="UuALRCBBpLXfMaaFEP2ohW" class="screen dark" id="s-dy">
+    <div data-page-node-id="gBHQ6GIkYiCzmcSuXlO7S8" class="kicker gold">短视频传播</div>
+    <h2 data-page-node-id="LIT0fI6xVGhxObwfhtcJd8" class="rv">2.8 万次播放，<br data-page-node-id="sAUPDzVB42lEtQSPE6n6cQ">主角是参与课程的孩子。</h2>
+    <div data-page-node-id="aAXWlnwCQjZCWih5ldOUD3" class="strip">
+      <div data-page-node-id="4j4SJm34NdG2vvYGNAHPST" class="dyc"><img data-page-node-id="MU6pBN3DVWXqhTqNkXiffY" loading="lazy" src="assets/douyin/dy1.jpg" alt="抖音视频"><div data-page-node-id="YreC8MxIMtsPnPDI8AiXo4" class="pl"><i data-page-node-id="FLQBkMYTMJxOuXzOwpMKhT"></i></div></div>
+      <div data-page-node-id="ZAZhmyXWKeAP1mvi6LYEUQ" class="dyc"><img data-page-node-id="rwA0X6On9gJglzwa2xyvI2" loading="lazy" src="assets/douyin/dy2.jpg" alt="抖音视频"><div data-page-node-id="pYivGKoTJvCI6YhRdB5nvO" class="pl"><i data-page-node-id="JotQy2sH7SNyGtCPedpQKh"></i></div></div>
+      <div data-page-node-id="gxiJCLdLF8AvdHeQ0MVrXr" class="dyc"><img data-page-node-id="VSzD54ECh7O71i4lUXhKEO" loading="lazy" src="assets/douyin/dy3.jpg" alt="抖音视频"><div data-page-node-id="GTt7noGcAs9iybMjNGcXjF" class="pl"><i data-page-node-id="0zDw6vGlOyMIesQ1qMuX8o"></i></div></div>
+      <div data-page-node-id="fZiDdDWBIasIHew9z8cPyk" class="dyc"><img data-page-node-id="9SZlkBoINzST75FdOz1MZ1" loading="lazy" src="assets/douyin/dy4.jpg" alt="抖音视频"><div data-page-node-id="P0ulmTNQ0YtgeFrPseYHkn" class="pl"><i data-page-node-id="3iZBc03R7CwaQMCBfvGydY"></i></div></div>
+      <div data-page-node-id="DoYy3DCJqG277c1xCEjQ3H" class="dyc"><img data-page-node-id="OAH1Vfg5D7IY6OUYGE8DK6" loading="lazy" src="assets/douyin/dy5.jpg" alt="抖音视频"><div data-page-node-id="hV7LXZDHTbtRmPDht5E3qV" class="pl"><i data-page-node-id="3OZ9tj5JyNbhloi6ZSPci2"></i></div></div>
+      <div data-page-node-id="Ih2qpqMkVuhrbKF8tQxawl" class="dyc"><img data-page-node-id="a3RhqnzHi6M5cFQnPXCW77" loading="lazy" src="assets/douyin/dy6.jpg" alt="抖音视频"><div data-page-node-id="lZc1rqyBSoiwaRrwiTG80B" class="pl"><i data-page-node-id="KAHyyoS3yMMRGPtHNLFLZN"></i></div></div>
+      <div data-page-node-id="KO9auuJ6ZGF2ENsxyrTwTT" class="dyc"><img data-page-node-id="vaYCODcQPIOeLl0CqVZxiv" loading="lazy" src="assets/douyin/dy7.jpg" alt="抖音视频"><div data-page-node-id="Iph4tlRikrP4AQkbedJpox" class="pl"><i data-page-node-id="UEGmiSoDpeaGKBDXatJe00"></i></div></div>
+      <div data-page-node-id="NHMZHLIWwMYauWHDZHHPeZ" class="dyc"><img data-page-node-id="dXlFRfysHAC05zgz7GYHQT" loading="lazy" src="assets/douyin/dy8.jpg" alt="抖音视频"><div data-page-node-id="b41YtRy7ULChV85FocniYs" class="pl"><i data-page-node-id="pGqSijznr2g8UUgd7bmHJW"></i></div></div>
+      <div data-page-node-id="zWFNe6XNv161WEqdewog0X" class="dyc"><img data-page-node-id="zzodk6gDZQTVA00HdPChq3" loading="lazy" src="assets/douyin/dy9.jpg" alt="抖音视频"><div data-page-node-id="6SnKRMYTqE5FxP7YlkRNpk" class="pl"><i data-page-node-id="hREaaOqijEzAUSXekklIVf"></i></div></div>
+    </div>
+    <div data-page-node-id="p3Qz70JXegpYnh0yZlVbbh" class="swipe-note"><span data-page-node-id="I4hAIHaPzPa50PLAYody1K">→</span> 左右滑动，浏览学生讲述片段</div>
+    <p data-page-node-id="sAWbRa0xVCZLP9J1Wh7QH3" class="strip-cap">账号「hubu星小伴」｜<b data-page-node-id="TjyJavYS8bGU0oJjsfNDFQ">321</b> 位粉丝｜累计播放 <b data-page-node-id="GHQfTbAlpxUhZLJKlrBvnT">2.8 万</b> 次</p>
+  </section>
+
+  <!-- ============ 话筒递过去 ============ -->
+  <section data-page-node-id="TnQI09MGqeOhE8aA4DeNE6" class="screen paper" id="s-pass">
+    <div data-page-node-id="BVDRxKepzrm6JtDd1M2bQ6" class="kicker">把话筒交给孩子</div>
+    <h2 data-page-node-id="8GqNOq58slFf2U28qlJWrx" class="rv">我们核心的做法，<br data-page-node-id="c7D0TPxJG6JyBtCsPYZEiG">是把机会交给少年。</h2>
+    <div data-page-node-id="41LCKxdSdCBBiq6LIIDIen" class="pass">
+      <div data-page-node-id="zO5EiqoPAxiqqUunBRH0TH" class="pass-row"><span data-page-node-id="1PpgOZhACAHSoe9Fq47hcZ" class="pf">从你听我讲</span><i data-page-node-id="LRBzZ6g1bZRg1nuy8p4hko">→</i><span data-page-node-id="c0cV9pZsN9FPQiWr3FvT1y" class="pt">到我听你讲</span></div>
+      <div data-page-node-id="tzwDwqDSJR7VfK6H9LXf3N" class="pass-row"><span data-page-node-id="ASCP7Tc6QN594Mgm7EGDkE" class="pf">从我搭台</span><i data-page-node-id="42hHWAsiSMLNVvPFyAFqXI">→</i><span data-page-node-id="jCYdodyQiDj34ytidGE6Ht" class="pt">到你唱主角</span></div>
+      <div data-page-node-id="W9oKgFsv9hYRtEh5HPI8dr" class="pass-row"><span data-page-node-id="KBDRkBUzPRmWjHFId2RhuP" class="pf">从我们讲完</span><i data-page-node-id="WZq17tzjH35OqIE2pHR7Aq">→</i><span data-page-node-id="Di2wgs7qjlBf7UDORE1VMg" class="pt">到他们开讲</span></div>
+    </div>
+    <div data-page-node-id="SvW4qFxKxjOFuSYWYezaeX" class="pass-note">
+      <p data-page-node-id="USNRDBHdJKwp11aFWMAAMr">第一堂课，由队员站在台前授课；最后一堂课，站上讲台的是孩子，由他们向同伴讲述“两弹一星”的故事。</p>
+      <p data-page-node-id="huKEh2FdbaMuzvA3JmL9LA">孩子们表达或许略显生涩，态度却格外认真。<b data-page-node-id="qaBdw2LjjtvRjp4zjQyHbd">当话筒交到孩子手中，这件事才算真正落地。</b></p>
+      <p data-page-node-id="AvOvyI5DVbLVZU9r7VojQD" class="pass-back">封面中举话筒的孩子，手中那支话筒，最初握在我们志愿者手里。</p>
+    </div>
+    <div data-page-node-id="7JVBZ78HKg1uZQiHD3xz6U" class="pass-seal"><span data-page-node-id="5hpfPN7G917VMTvTK7vBzH">递</span></div>
+  </section>
+
+  <!-- ============ 12 ============ -->
+  <section data-page-node-id="bBntM3o6l1DB6cs0GLxISJ" class="screen dark" id="s12">
+    <div data-page-node-id="dVdE0htnLhGmflFSYrwkmA" class="spark" id="spark"></div>
+    <div data-page-node-id="TZn38dhvUdTDnwvFmnQRwe" class="endline">
+      先辈隐姓埋名，托举起大国<em data-page-node-id="BTLI7IQGrx5hh8okdlu63n">重器</em>；<br data-page-node-id="DQtyOvCe3ovHDw6nAq8WOe">
+      我们以志愿宣讲，传递<em data-page-node-id="ELqOnZvzJTrzx4hNoIEfJw">奋斗故事</em>；<br data-page-node-id="ipxiueYXW63BkG32MVNktG">
+      把话筒交给少年，让<em data-page-node-id="49HHi4I7DMHaJRiXkCDOF6">星火</em>接续生长。
+    </div>
+    <div data-page-node-id="uD3xrSpZLI3AVSOAqncLB5" class="endsign">星火代代相传</div>
+    <div data-page-node-id="YtuLnjD1YS8uKaoBZqqw6s" class="endcta">
+      <a data-page-node-id="YVOrJDmtGRWDYfDat1w4ri" class="cta" href="https://weixin.qq.com/sph/AkAgz4yDAC" target="_blank" rel="noopener">
+        <span data-page-node-id="Rs9ZeeirqrD2sGBcc1Nzjn" class="play"><i data-page-node-id="jIZsnVOfk362HKfz7yc6vC"></i></span> 查看完整成果视频
+      </a>
+      <div data-page-node-id="4MRP9o0xUXRFoFCIyfvGIQ" class="cta-tip">微信里打开更顺畅</div>
+      <div data-page-node-id="o0UGBjKSOeoh3KlJBL0p4P" class="endqr">
+        <img data-page-node-id="YRxHNk0KAaUTpATiw3iFuE" src="assets/cover/qr-douyin.jpg" alt="抖音二维码" loading="lazy">
+        <p data-page-node-id="AtHxFI6AGcZcvglYM1MHc3"><b data-page-node-id="4Qe3mOJG1wqUyDlnifn2tC">抖音 · hubu星小伴</b><br data-page-node-id="tIzUPnrXBDpq73R0cKql3o">抖音号 30835862652<br data-page-node-id="N8VlxEr9HbBzNCSrACEtqT">扫码回看课堂现场</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div data-page-node-id="qjyxTa9B9bxy5LZGTYE4Df" id="hint"><b data-page-node-id="3bdCbK7dbCP3AqlnDtmmYA"></b>上滑</div>
+
+<div data-page-node-id="FrpUmJHRNSU26Dd7absSD2" id="story" role="dialog" aria-modal="true" aria-label="故事详情">
+  <div data-page-node-id="RIXoV82WMRCvNeYUdZdNqw" class="st-wrap">
+    <div data-page-node-id="PVsFo3m3x9OntC7qA2CFRW" class="st-top">
+      <span data-page-node-id="1UqsivLw17kvi10c8v3YEl"><b data-page-node-id="89axkkwfNYy6WtFEEnYDnL" id="stNo">01 / 05</b>　<span data-page-node-id="gpFQIbRRw4Cqr0NHc7mOtj" id="stKind">时间线</span></span>
+      <span data-page-node-id="Ua6tAkKEaQqK2e1kmLH7pT" class="st-x" onclick="closeStory()">关闭 ✕</span>
+    </div>
+    <div data-page-node-id="KUL1GBgGC9UzuHVAt2LbPZ" class="st-scroll" id="stScroll">
+      <div data-page-node-id="hQOErhkEJmH4VGTqjVzEQZ" class="st-era" id="stEra"></div>
+      <h3 data-page-node-id="FqnUwLQvF77K1uqtaRsjui" class="st-title" id="stTitle"></h3>
+      <div data-page-node-id="luVF6q1ecHh7rgBjv3MwcC" class="st-date" id="stDate"></div>
+      <div data-page-node-id="Qcggv3ZrThAztypEguHCvq" class="st-facts" id="stFacts"></div>
+      <div data-page-node-id="HtnAiRLOF9quQRsiA5EEjn" class="st-body" id="stBody"></div>
+      <div data-page-node-id="y2KxJy0SDW1pYsCrBMUhGK" class="st-quote" id="stQuote"></div>
+      <div data-page-node-id="K9s5oGL4cz5VC4p78QhSHR" class="st-tail"><b data-page-node-id="qf24CS0UOIgoMTr7nOCjmp" id="stTailLab"></b><p data-page-node-id="6O3qx2M7gQ9oPCmnF5cGcl" id="stTail"></p></div>
+      <div data-page-node-id="UjZiqMH5F81dWzlRpvSbxz" class="st-nav">
+        <button data-page-node-id="sRI0Ng4Sm6hhl1tpziig0c" class="st-next" id="stNext" onclick="storyStep(1)"></button>
+      </div>
+      <div data-page-node-id="e7G8fEIGgSKrGTRwywp5BY" class="st-foot">星火伴学 · 两弹一星精神志愿宣讲</div>
+    </div>
+  </div>
+</div>
+
+<div data-page-node-id="gPUIxzIONvRiy15XWbhMVc" id="lb" onclick="closeLb()">
+  <div data-page-node-id="ASkVJN1OIRsihO5e9gfsqf" class="lb-x">关闭 ✕</div>
+  <img data-page-node-id="j57OVSY7G2m1FGaF9yvW8g" id="lbimg" alt="">
+  <div data-page-node-id="Li0QhOWfISnnQmj8m4UCfl" class="lb-t" id="lbt"></div>
+</div>
+
+<div data-page-node-id="NRaX3qtRE0dK9hZV0gSjvz" id="player" onclick="if(event.target.id==='player')closeVideo()">
+  <div data-page-node-id="44ov41G0hu2DcwxsGdAjaN" class="box">
+    <div data-page-node-id="q2HshrzGkREYpadaMyW378" class="close" onclick="closeVideo()">关闭 ✕</div>
+    <video data-page-node-id="QjU26rB8Yavm0ieg3IA9kS" id="vid" controls="" playsinline="" preload="none"></video>
+    <div data-page-node-id="MSKBvJhYcuRVIpejxc6fm1" class="tip" id="vtip" style="display:none"></div>
+  </div>
+</div>
+
+<script data-page-node-id="fGUAMyHV9jqagSgG892OGj" data-pnid-children="2LL0vXA8ccg6zbdsr6ozc5">
+/* ---------- 故事详情 ---------- */
+var STORY={
+  t1:{
+    kind:'时间线',era:'1955 · 决策',title:'桌上那块石头，让仪器响了起来',
+    date:'1955 年 1 月 15 日 · 北京 · 中南海',
+    facts:[['地点','中南海'],['关键','决定发展原子能事业'],['随后','1956 年国防部五院成立']],
+    paras:[
+      '1955 年 1 月 15 日下午，中南海的一间会议室里，桌上摆着两样东西：一块从广西找来的铀矿石，和一台盖革计数器。地质学家李四光把石头放上桌，物理学家钱三强把探测器凑过去，仪器立刻发出急促的响声——那块看起来平平无奇的石头，会“喊”。',
+      '那天在场的人，大多没见过铀。但那阵响声的意思，谁都听懂了：中国有铀矿，中国可以自己搞。会议开了一下午，最后作出决定——发展中国的原子能事业。后来，人们把这一天看作中国核工业的起点。',
+      '同年秋天，被美国扣留了五年的钱学森从罗湖桥走回内地。第二年，国防部第五研究院成立，他出任院长。再往后，一批人陆续从大学、研究所、工厂里“消失”，去了地图上找不到名字的地方。',
+      '他们中的很多人没有留下照片，只留下一个代号。1959 年 6 月，苏联拒绝提供原子弹样品和技术资料，随后撤走全部专家、带走图纸。中国人给第一颗原子弹取了个代号——“596”，就是那个月份。'
+    ],
+    quote:'“外国人能搞的，难道中国人不能搞？”——钱学森，1955 年',
+    tailLab:'讲给孩子听',
+    tail:'那一天，我们手里只有一块石头、一台会响的仪器，和一句“自己搞”。后来所有的事，都是从这声“响”开始的。'
+  },
+  t2:{
+    kind:'时间线',era:'1964 · 原子弹',title:'一百零二米高的铁塔，没了',
+    date:'1964 年 10 月 16 日 15 时 · 新疆罗布泊',
+    facts:[['代号','596'],['方式','102 米铁塔塔爆'],['当量','约 2 万吨']],
+    paras:[
+      '1964 年 10 月 16 日下午三点，罗布泊。风很大。几百名参试人员趴在几十公里外的掩体里，戴着特制的护目镜，盯着远处那座 102 米高的铁塔。塔顶上，是中国第一颗原子弹。',
+      '倒计时归零。先是极亮的一闪，比太阳还刺眼；紧接着，是地面传过来的震动；然后，蘑菇云一点一点升了起来。有人跳起来喊，有人愣在原地，有人抱着身边的人哭。那朵云，中国人等了九年。',
+      '爆心的那座铁塔被瞬间气化，地面上留下一个大坑。所有的测量都在起爆前交给了自动记录仪器——人们是靠这些数据，才敢相信它真的成了。',
+      '这颗弹的代号叫“596”，纪念 1959 年 6 月苏联毁约的那一天。它的每一个关键数据，都是中国人用算盘、计算尺和手摇计算机，一格一格摇出来的。当天，中国政府向世界承诺：在任何时候、任何情况下，都不首先使用核武器。这句话，我们守到今天。'
+    ],
+    quote:'“我们不但要有更多的飞机和大炮，而且还要有原子弹。”——毛泽东，1956 年',
+    tailLab:'讲给孩子听',
+    tail:'孩子问，原子弹是干什么的？我们说，它是让战争不敢轻易开始的东西。我们造它，是为了永远不用它。'
+  },
+  t3:{
+    kind:'时间线',era:'1966 · 两弹结合',title:'把子弹，装进枪里',
+    date:'1966 年 10 月 27 日 9 时 · 甘肃酒泉 → 新疆罗布泊',
+    facts:[['导弹','东风二号甲'],['飞行','9 分 14 秒'],['意义','具备实战能力']],
+    paras:[
+      '原子弹爆炸成功，只是有了“子弹”。要让它真能用，还得有“枪”——能把它送出去的导弹。1966 年 10 月 27 日上午九点，一枚装着核弹头的东风二号甲，从酒泉的发射塔上起飞。',
+      '这是一次风险极高的试验：导弹要飞越自己的国土。发射前，弹道下方的居民被一一疏散，参试人员全部撤到安全距离之外。所有人心里都清楚，万一在发射台上出了事，后果不堪设想。',
+      '九分钟后，罗布泊上空闪过一团光。导弹起飞、飞行、核弹起爆，全部按计划完成。从这一天起，中国有了真正可以实战的核武器——不再只是“有”，而是“能用”。',
+      '外电后来评论说，这是一个在世界核试验史上没有先例的动作：在自己的国土上，用真弹头做飞行试验。'
+    ],
+    quote:'档案记录：导弹飞行 9 分 14 秒，核弹头在预定区域上空爆炸，试验成功。',
+    tailLab:'讲给孩子听',
+    tail:'一枚弹放在仓库里，是“有”；装到能飞几千公里的导弹上，才是“不怕”。这中间隔着的，是无数个不敢出错的细节。'
+  },
+  t4:{
+    kind:'时间线',era:'1967 · 氢弹',title:'两年八个月',
+    date:'1967 年 6 月 17 日 8 时 20 分 · 新疆罗布泊',
+    facts:[['方式','飞机空投'],['当量','330 万吨'],['用时','2 年 8 个月']],
+    paras:[
+      '1967 年 6 月 17 日清晨，一架轰-6 甲飞机从马兰机场起飞，弹舱里挂着一颗氢弹。八点二十分，它在罗布泊上空投下。降落伞打开，弹体缓缓下坠，在约 2900 米的高度被引爆。',
+      '火球比原子弹大得多，蘑菇云一直顶到两万多米。当量 330 万吨，是那颗原子弹的一百五十多倍。',
+      '从 1964 年 10 月 16 日到这一天，中国只用了 2 年 8 个月。同样的一段路，美国走了 7 年 3 个月，苏联 6 年 3 个月，英国 4 年 7 个月，法国 8 年 6 个月。',
+      '这条路的关键，是一个从没留过学的中国人。于敏带着一群三十岁上下的年轻人，在上海华东计算所打了一场“百日会战”，用当时全国唯一一台每秒五万次的计算机，把氢弹自持燃烧的那把“钥匙”找了出来。后来，这个构型被称作“于敏构型”。'
+    ],
+    quote:'“一个人的名字，早晚是要没有的。能把微薄的力量融进祖国的强盛之中，便足以自慰了。”——于敏',
+    tailLab:'讲给孩子听',
+    tail:'两年八个月，不是运气好。是一群人把一辈子的时间，压进了这三年。'
+  },
+  t5:{
+    kind:'时间线',era:'1970 · 人造卫星',title:'一首歌，从太空传回来',
+    date:'1970 年 4 月 24 日 21 时 35 分 · 甘肃酒泉',
+    facts:[['卫星','东方红一号'],['重量','173 公斤'],['在轨工作','28 天']],
+    paras:[
+      '1970 年 4 月 24 日晚上九点三十五分，长征一号运载火箭在酒泉点火。十三分钟后，星箭分离，东方红一号进入预定轨道。',
+      '这颗卫星重 173 公斤，比前四个国家第一颗卫星的重量加起来还多。它是一个 72 面体，表面贴着温控涂层，播送的《东方红》乐曲通过广播，传进了千家万户的收音机。',
+      '为了让地面上的人“看得见”，技术人员给末级火箭加了一条“观测裙”——火箭跟着卫星一起在天上走，亮得像一颗会移动的星。那几天，很多人搬着小板凳坐在院子里，仰着头找它。',
+      '中国成为世界上第五个独立研制和发射人造卫星的国家。从第一颗原子弹到第一颗卫星，我们用了不到六年。'
+    ],
+    quote:'“上得去、抓得住、听得到、看得见。”——东方红一号的四条硬指标',
+    tailLab:'讲给孩子听',
+    tail:'那天晚上，很多中国人在院子里抬头。他们看见的是一颗会走的星星，听见的是一首歌。那颗星星，是他们自己的。'
+  },
+  p1:{
+    kind:'人物',era:'1911 — 2009 · 导弹与航天',title:'被扣了五年，他还是回来了',
+    date:'1955 年 10 月 8 日，他从罗湖桥走进内地',
+    facts:[['领域','空气动力学 · 火箭'],['职务','国防部五院首任院长'],['称号','中国航天之父']],
+    paras:[
+      '1935 年，钱学森去美国学航空。二十年后，他已经是加州理工学院的教授，参与过美国最早的火箭研究。新中国成立的消息传来，他收拾行李，准备回家。',
+      '美国人不想让他走。海军次长金布尔说过一句话：他无论走到哪里，都抵得上五个师。1950 年，他被拘留，后来被软禁，一关就是五年。五年里，他的研究笔记被没收，出门要报告，连信件都要被拆开检查。',
+      '1955 年 9 月 17 日，他带着妻子和孩子，登上“克利夫兰总统号”。10 月 8 日，一家人从罗湖桥走回内地。有记者问他还回不回美国，他说：我回去干什么？我的事业在中国。',
+      '第二年，国防部第五研究院成立，他出任院长。中国第一枚导弹、第一颗人造卫星、第一艘核潜艇的论证，都有他的影子。1999 年，他获得“两弹一星”功勋奖章。'
+    ],
+    quote:'“我的事业在中国，我的成就在中国，我的归宿在中国。”——钱学森',
+    tailLab:'一个细节',
+    tail:'他回国时，行李里没有金银细软，只有八百多公斤的书和笔记——那是他二十年的全部家当。'
+  },
+  p2:{
+    kind:'人物',era:'1924 — 1986 · 核物理',title:'他消失了二十八年',
+    date:'1958 年，他接下那件不能说的事',
+    facts:[['隐姓埋名','28 年'],['身份','原子弹理论设计负责人'],['名字公开','1986 年 6 月']],
+    paras:[
+      '1950 年，26 岁的邓稼先在普渡大学拿到博士学位。九天后，他登上了回国的船。有人叫他“博士娃娃”，因为他年纪太轻，脸也太嫩。',
+      '1958 年，组织找他谈话，问他愿不愿意去做一件大事，做好了，这辈子就值了。他答应了。回家后，他对妻子许鹿希说：我的生命就献给未来的工作了，做成了这件事，我这一生就过得很有意义，就是为它死了也值得。',
+      '第二天起，他从亲友的视线里消失了。二十八年，妻子不知道他在哪、在做什么，只知道他偶尔回来，很瘦，很累，什么也不说。',
+      '1979 年，一次空投试验中核弹没有响。他推开拦他的人，走进爆区去找弹片。那次之后，他的身体垮了。1986 年 6 月，他的名字第一次出现在报纸上；一个月后，他去世了，六十二岁。'
+    ],
+    quote:'“不要让人家把我们落得太远……”——邓稼先，临终前',
+    tailLab:'一个细节',
+    tail:'他曾对朋友说，原子弹的奖金是十元，氢弹的奖金也是十元。说这话时，他是笑着的。'
+  },
+  p3:{
+    kind:'人物',era:'1909 — 1968 · 力学 · 核武器',title:'最后那一刻，他们抱在一起',
+    date:'1968 年 12 月 5 日 · 北京',
+    facts:[['领域','核弹 · 导弹 · 卫星'],['身份','唯一横跨三领域的功勋科学家'],['追认','1968 年 12 月 25 日烈士']],
+    paras:[
+      '郭永怀是钱学森最倚重的同行之一。1956 年，他放弃康奈尔大学的教职回国，临走前把十几年的研究手稿一页页烧掉——他说，这些东西带不走，带走了也没用。',
+      '1968 年 12 月 4 日，他在青海的试验基地拿到一组关键数据，急着回北京汇报。第二天凌晨，飞机在首都机场附近失事。',
+      '救援的人赶到时，看到两具烧焦的遗体紧紧抱在一起。费力分开后，中间掉出一个公文包，里面的热核导弹试验数据完好无损。抱着他的，是警卫员牟方东。',
+      '那一年，他五十九岁。二十天后，他被追认为烈士。1999 年，他被追授“两弹一星”功勋奖章——二十三个人里，只有他是以烈士的身份。'
+    ],
+    quote:'“作为一个中国人，有责任回到祖国去。”——郭永怀，1956 年回国前',
+    tailLab:'一个细节',
+    tail:'1999 年 9 月，二十三枚功勋奖章颁出。其中一枚，只能由他的家人代领。'
+  },
+  p4:{
+    kind:'人物',era:'1907 — 1998 · 核物理',title:'他改名王京，改了十七年',
+    date:'1961 年 4 月，他答应了一件不能说的事',
+    facts:[['化名','王京'],['隐姓埋名','17 年'],['贡献','核试验 · 惯性约束聚变']],
+    paras:[
+      '1959 年，王淦昌在苏联杜布纳联合核子研究所发现了反西格马负超子，国际上正等着他拿更大的成果。',
+      '1961 年 4 月，刘杰和钱三强找到他，希望他改行参加原子弹研制，并且从此隐姓埋名。他想了一会儿，只说了一句话：我愿以身许国。',
+      '从那以后，国际上少了一个王淦昌，中国的核试验基地多了一个“王京”。这个名字用了十七年，连他的家人都不知道他在哪里、在做什么。',
+      '他在戈壁滩上参与组织了一次又一次核试验，还独立提出了用激光打靶实现核聚变的设想。1998 年他去世；第二年，“两弹一星”功勋奖章颁授，是他的子女替他领的。'
+    ],
+    quote:'“我愿以身许国。”——王淦昌，1961 年',
+    tailLab:'一个细节',
+    tail:'他在苏联发现的反西格马负超子，被国际物理学界认为是最有可能拿诺贝尔奖的成果之一。回国后，他再没提过这件事。'
+  },
+  p5:{
+    kind:'人物',era:'1926 — 2019 · 理论物理',title:'没留过学，他算出了氢弹',
+    date:'1961 年 1 月，他改了研究方向',
+    facts:[['称号','国产土专家一号'],['关键','于敏构型'],['名字解禁','1988 年']],
+    paras:[
+      '于敏没出过国，没喝过洋墨水，被人称作“国产土专家一号”。1961 年 1 月，钱三强找他谈话，希望他从基础理论研究转到氢弹研制。他答应了，从此不再发表论文。',
+      '1965 年 9 月，他带着一群年轻人到上海华东计算所，打了一场“百日会战”。全国唯一一台每秒五万次的计算机，昼夜不停地跑；他守在机房里，从堆成山的纸带中找那一组对得上的数。',
+      '一百天后，他们找到了氢弹自持热核燃烧的关键。这个构型后来被称作“于敏构型”，是世界上两种氢弹构型之一。',
+      '从 1961 年到 1988 年，他的名字被保密了二十八年。妻子直到很晚才知道，丈夫做的是一件“这么高级的秘密工作”。2019 年他去世，同年被追授“共和国勋章”。'
+    ],
+    quote:'“一个人的名字，早晚是要没有的。”——于敏',
+    tailLab:'一个细节',
+    tail:'他说自己最愧对的是妻子。几十年里，家里的事他几乎没管过；晚年接受采访，说到她，他沉默了很久。'
+  }
+};
+var GROUPS={t:['t1','t2','t3','t4','t5'],p:['p1','p2','p3','p4','p5']};
+var curGroup=null,curIdx=0;
+function openStory(key){
+  var d=STORY[key]; if(!d) return;
+  var g=GROUPS[key.charAt(0)], i=g.indexOf(key);
+  curGroup=g; curIdx=i;
+  document.getElementById('stKind').textContent=d.kind;
+  document.getElementById('stNo').textContent=(i<9?'0':'')+(i+1)+' / 0'+g.length;
+  document.getElementById('stEra').textContent=d.era;
+  document.getElementById('stTitle').textContent=d.title;
+  document.getElementById('stDate').textContent=d.date;
+  var f='',b='';
+  d.facts.forEach(function(x){f+='<div><b>'+x[0]+'</b><span>'+x[1]+'</span></div>'});
+  d.paras.forEach(function(p){b+='<p>'+p+'</p>'});
+  document.getElementById('stFacts').innerHTML=f;
+  document.getElementById('stBody').innerHTML=b;
+  var qp=d.quote.split('——');
+  document.getElementById('stQuote').innerHTML='<div>'+qp[0]+'</div>'+(qp[1]?'<div class="st-attr">—— '+qp[1]+'</div>':'');
+  document.getElementById('stTailLab').textContent=d.tailLab;
+  document.getElementById('stTail').textContent=d.tail;
+  var nx=document.getElementById('stNext');
+  if(i<g.length-1){
+    nx.innerHTML='下一则 ▸<span>'+STORY[g[i+1]].title+'</span>';
+    nx.setAttribute('data-next',g[i+1]);
+  }else{
+    nx.innerHTML='读完了，回到这一屏<span>'+d.kind+' · '+(i+1)+' / '+g.length+'</span>';
+    nx.setAttribute('data-next','');
+  }
+  document.getElementById('stScroll').scrollTop=0;
+  var st=document.getElementById('story');
+  st.classList.remove('anim'); void st.offsetWidth;
+  st.classList.add('on','anim');
+}
+function closeStory(){
+  document.getElementById('story').classList.remove('on');
+}
+function storyStep(){
+  var nx=document.getElementById('stNext');
+  var k=nx.getAttribute('data-next');
+  if(k) openStory(k); else closeStory();
+}
+var pd={x:0,y:0};
+document.addEventListener('pointerdown',function(e){pd={x:e.clientX,y:e.clientY}},true);
+document.addEventListener('click',function(e){
+  var t=e.target.closest?e.target.closest('[data-story]'):null;
+  if(!t) return;
+  if(Math.abs(e.clientX-pd.x)>10||Math.abs(e.clientY-pd.y)>10) return;
+  openStory(t.getAttribute('data-story'));
+});
+document.addEventListener('keydown',function(e){
+  var st=document.getElementById('story');
+  if(e.key==='Escape'&&st.classList.contains('on')) closeStory();
+  if((e.key==='Enter'||e.key===' ')&&document.activeElement&&document.activeElement.hasAttribute('data-story')&&!st.classList.contains('on')){
+    e.preventDefault(); openStory(document.activeElement.getAttribute('data-story'));
+  }
+});
+</script>
+<script data-page-node-id="Yhqow3AFqlvBY3FaqGIdCC" data-pnid-children="DauUsYIEjNjfXZkP6gIynv">
+/* ---------- 三张纸：翻牌 ---------- */
+(function(){
+  Array.prototype.forEach.call(document.querySelectorAll('.p-card'),function(c){
+    c.addEventListener('click',function(){c.classList.toggle('flip')});
+  });
+})();
+
+/* ---------- 报道截图放大 ---------- */
+(function(){
+  var strip=document.querySelector('#s-news .strip'); if(!strip) return;
+  strip.addEventListener('click',function(e){
+    var c=e.target.closest?e.target.closest('.nw'):null;
+    if(!c) return;
+    var im=c.querySelector('img');
+    openLb(im.getAttribute('src'),'报道原文截图');
+  });
+})();
+
+/* ---------- 六词展开 ---------- */
+(function(){
+  var box=document.getElementById('six'); if(!box) return;
+  var tip=document.getElementById('wtip');
+  var def=tip.textContent;
+  box.addEventListener('click',function(e){
+    var w=e.target.closest?e.target.closest('.word'):null;
+    if(!w) return;
+    var on=w.classList.contains('on');
+    Array.prototype.forEach.call(box.querySelectorAll('.word'),function(x){x.classList.remove('on')});
+    if(on){tip.textContent=def;return}
+    w.classList.add('on');
+    tip.innerHTML='<b>'+w.textContent+'</b>　'+w.getAttribute('data-d');
+  });
+})();
+
+/* ---------- 市级感谢信 ---------- */
+var CITY=[
+  ['city1.jpg','付可心'],['city2.jpg','金　颖'],['city3.jpg','卢　涛'],['city4.jpg','叶　瑶']
+];
+(function(){
+  var g=document.getElementById('cityGrid'); if(!g) return;
+  CITY.forEach(function(c){
+    var f=document.createElement('figure');
+    var im=document.createElement('img');
+    im.src='assets/honors/'+c[0]; im.alt=c[1]+' 市级感谢信'; im.loading='lazy';
+    var cap=document.createElement('figcaption'); cap.textContent=c[1];
+    f.appendChild(im); f.appendChild(cap);
+    f.addEventListener('click',function(){ openLb('assets/honors/'+c[0], c[1]+' · 市级感谢信'); });
+    g.appendChild(f);
+  });
+})();
+
+/* ---------- 志愿者证书 ---------- */
+var CERTS=[
+  ['v1.jpg','付可心','优秀志愿者'],
+  ['v2.jpg','卢　涛','优秀志愿者'],
+  ['v3.jpg','潘　念','优秀志愿者'],
+  ['v4.jpg','夏格萍','优秀志愿者'],
+  ['c1.jpg','金　颖','志愿者证书'],
+  ['c2.jpg','潘　念','志愿者证书'],
+  ['c3.jpg','叶　瑶','志愿者证书']
+];
+(function(){
+  var g=document.getElementById('certSwipe'); if(!g) return;
+  CERTS.forEach(function(c){
+    var f=document.createElement('figure');
+    var im=document.createElement('img');
+    im.src='assets/honors/'+c[0]; im.alt=c[1]+' '+c[2]; im.loading='lazy';
+    var cap=document.createElement('figcaption'); cap.textContent=c[1]+' · '+c[2];
+    f.appendChild(im); f.appendChild(cap);
+    f.addEventListener('click',function(){ openLb('assets/honors/'+c[0], c[1]+' · '+c[2]); });
+    g.appendChild(f);
+  });
+})();
+
+/* ---------- 作品画廊 ---------- */
+var WORKS=[
+  ['gallery/g01.jpg','绘画','火箭'],
+  ['gallery/g02.jpg','绘画','火箭'],
+  ['gallery/g03.jpg','绘画','祖国万岁'],
+  ['gallery/g04.jpg','绘画','火箭'],
+  ['gallery/g05.jpg','绘画','彩虹火箭'],
+  ['gallery/g06.jpg','黏土','火箭'],
+  ['gallery/g07.jpg','黏土','手捏彩盘'],
+  ['gallery/g08.jpg','黏土','火箭'],
+  ['gallery/g09.jpg','黏土','火箭'],
+  ['gallery/g10.jpg','黏土','火箭'],
+  ['gallery/g11.jpg','剪纸','火箭'],
+  ['gallery/g12.jpg','剪纸','动手做'],
+  ['gallery/g13.jpg','剪纸','火箭'],
+  ['gallery/g14.jpg','剪纸','水火箭'],
+  ['gallery/g15.jpg','黏土','火箭'],
+  ['gallery/g16.jpg','黏土','火箭'],
+  ['gallery/g17.jpg','黏土','火箭'],
+  ['gallery/g18.jpg','剪纸','火箭'],
+  ['gallery/c1.jpg','手写','给老师的信'],
+  ['gallery/c2.jpg','手写','给老师的信'],
+  ['gallery/c3.jpg','手写','给老师的信']
+];
+function pad2(n){return n<10?'0'+n:''+n}
+function openLb(src,title){
+  document.getElementById('lbimg').src=src;
+  document.getElementById('lbt').textContent=title||'';
+  document.getElementById('lb').classList.add('on');
+}
+function closeLb(){
+  document.getElementById('lb').classList.remove('on');
+  var g=document.querySelector('.gal'); if(g) g.classList.remove('paused');
+  if(window.__liveVideo && document.getElementById('s9').classList.contains('gal-on')) window.__liveVideo(1);
+  setTimeout(function(){document.getElementById('lbimg').src=''},260);
+}
+(function(){
+  var sec=document.getElementById('s9');
+  if(!sec) return;
+  var built=false;
+  function fill(el,arr,base){
+    var h='';
+    for(var k=0;k<2;k++){
+      for(var i=0;i<arr.length;i++){
+        var w=arr[i], no=pad2(base+i);
+        h+='<figure class="gear" data-f="'+w[0]+'" data-t="No.'+no+'  '+w[1]+' · '+w[2]+'">'+
+           '<img loading="lazy" src="assets/'+w[0]+'" alt="'+w[2]+'">'+
+           '<figcaption><b>No.'+no+'</b>'+w[1]+' · '+w[2]+'</figcaption></figure>';
+      }
+    }
+    el.innerHTML=h;
+  }
+  function build(){
+    if(built) return; built=true;
+    var half=Math.ceil(WORKS.length/2);
+    fill(document.getElementById('ga'),WORKS.slice(0,half),1);
+    fill(document.getElementById('gb'),WORKS.slice(half),half+1);
+    Array.prototype.forEach.call(document.querySelectorAll('.gear'),function(g,i){
+      g.style.animationDelay=((i%14)*26)+'ms';
+    });
+    var gal=document.querySelector('.gal');
+    gal.addEventListener('click',function(e){
+      var c=e.target.closest?e.target.closest('.gear'):null;
+      if(!c) return;
+      openLb('assets/'+c.getAttribute('data-f'), c.getAttribute('data-t'));
+      gal.classList.add('paused');
+      if(window.__liveVideo) window.__liveVideo(0);
+    });
+    gal.addEventListener('pointerdown',function(){gal.classList.add('paused')});
+    window.addEventListener('pointerup',function(){
+      setTimeout(function(){
+        if(!document.getElementById('lb').classList.contains('on')) gal.classList.remove('paused');
+      },150);
+    });
+  }
+  var lv=document.getElementById('livev');
+  function live(on){
+    if(!lv) return;
+    if(on){ var pr=lv.play(); if(pr&&pr.catch) pr.catch(function(){}) }
+    else lv.pause();
+  }
+  window.__liveVideo=live;
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(e.isIntersecting){build();sec.classList.add('gal-on');live(1)}
+        else{sec.classList.remove('gal-on');live(0)}
+      });
+    },{threshold:.2}).observe(sec);
+  }else{build();sec.classList.add('gal-on');live(1)}
+})();
+
+/* ---------- 表扬信墙 ---------- */
+(function(){
+  var wall=document.getElementById('wall');
+  // 亮度不佳的翻拍件排到最后，观感更整齐
+  var order=[1,2,3,4,5,7,8,9,10,11,12,13,14,15,16,6];
+  order.forEach(function(n){
+    var d=document.createElement('div');
+    var f='L'+(n<10?'0'+n:n)+'.jpg';
+    d.innerHTML='<img loading="lazy" src="assets/letters/'+f+'" alt="表扬信">';
+    wall.appendChild(d);
+  });
+})();
+
+/* ---------- 星火粒子 ---------- */
+(function(){
+  var box=document.getElementById('spark');
+  for(var i=0;i<26;i++){
+    var s=document.createElement('i');
+    s.style.left=(Math.random()*100)+'%';
+    s.style.animationDuration=(5+Math.random()*6)+'s';
+    s.style.animationDelay=(Math.random()*7)+'s';
+    s.style.setProperty('--dx',((Math.random()-.5)*70)+'px');
+    var sc=.6+Math.random()*1.6;
+    s.style.width=s.style.height=(2*sc)+'px';
+    box.appendChild(s);
+  }
+})();
+
+/* ---------- 入场观察 ---------- */
+var seen={};
+var io=new IntersectionObserver(function(es){
+  es.forEach(function(e){
+    if(e.isIntersecting && !seen[e.target.id]){
+      seen[e.target.id]=1;
+      e.target.classList.add('in');
+      if(e.target.id==='s6') countUp(e.target);
+      if(e.target.id==='s9'||e.target.id==='s11') fillBars(e.target);
+    }
+  });
+},{threshold:.18});
+document.querySelectorAll('.screen').forEach(function(s){io.observe(s)});
+
+/* 首屏直接播放 */
+window.addEventListener('load',function(){
+  var s1=document.getElementById('s1');
+  setTimeout(function(){s1.classList.add('on')},120);
+});
+
+/* ---------- 数字滚动 ---------- */
+function countUp(scope){
+  scope.querySelectorAll('.num').forEach(function(el){
+    var target=parseInt(el.dataset.n,10), suf=el.dataset.suffix||'', t0=null, dur=1300;
+    function step(ts){
+      if(!t0)t0=ts;
+      var p=Math.min(1,(ts-t0)/dur);
+      var e=1-Math.pow(1-p,3);
+      el.textContent=Math.round(target*e)+suf;
+      if(p<1)requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  });
+}
+
+/* ---------- 媒体条 ---------- */
+function fillBars(scope){
+  scope.querySelectorAll('.bar-fill').forEach(function(el){
+    el.style.width=el.dataset.w+'%';
+  });
+}
+
+/* ---------- 进度与提示 ---------- */
+var bar=document.querySelector('#bar i');
+var hint=document.getElementById('hint');
+function onScroll(){
+  var h=document.documentElement.scrollHeight-window.innerHeight;
+  var p=h>0?window.scrollY/h:0;
+  bar.style.width=(p*100)+'%';
+  hint.classList.toggle('on', p<0.97);
+}
+window.addEventListener('scroll',onScroll,{passive:true});
+onScroll();
+
+/* ---------- 跳转 ---------- */
+function to(id){
+  var el=document.getElementById(id);
+  if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+/* ---------- 视频 ---------- */
+var player=document.getElementById('player'),vid=document.getElementById('vid'),vtip=document.getElementById('vtip');
+function playVideo(src,title){
+  player.classList.add('on');
+  vtip.style.display='none';
+  vid.style.display='block';
+  vid.src=src;
+  vid.play().catch(function(){});
+}
+vid.addEventListener('error',function(){
+  vid.style.display='none';
+  vtip.style.display='block';
+  vtip.innerHTML='视频还没有接入<br><span style="font-size:11.5px;opacity:.7">请把视频放到 assets/video/ 目录下</span>';
+});
+function closeVideo(){
+  player.classList.remove('on');
+  vid.pause();
+  vid.removeAttribute('src');
+  vid.load();
+}
+
+/* ---------- 声音：背景音乐 + 轻音效 ---------- */
+document.addEventListener('DOMContentLoaded',function(){
+  var a=document.getElementById('bgm'),btn=document.getElementById('snd'),toast=document.getElementById('sndtoast');
+  var off=localStorage.getItem('xh-snd-off')==='1', ctx=null, tmr=null;
+  a.volume=.32;
+  function sync(){
+    btn.classList.toggle('on',!off&&!a.paused);
+    btn.setAttribute('aria-pressed',String(!off&&!a.paused));
+    btn.setAttribute('aria-label',off?'开启背景音乐':'关闭背景音乐');
+  }
+  function play(){
+    if(off)return;
+    var pr=a.play(); if(pr&&pr.catch)pr.catch(function(){});
+  }
+  function showToast(){
+    clearTimeout(tmr);toast.classList.add('on');
+    tmr=setTimeout(function(){toast.classList.remove('on')},3200);
+  }
+  a.addEventListener('playing',showToast,{once:true});
+  a.addEventListener('pause',sync); a.addEventListener('play',sync);
+  function first(e){
+    if(e&&e.target&&e.target.closest&&e.target.closest('#snd'))return;
+    play();
+    document.removeEventListener('pointerdown',first);
+    document.removeEventListener('keydown',first);
+  }
+  document.addEventListener('pointerdown',first);
+  document.addEventListener('keydown',first);
+  btn.addEventListener('click',function(e){
+    e.stopPropagation();off=!off;
+    localStorage.setItem('xh-snd-off',off?'1':'0');
+    if(off){a.pause();}else{play();sfx('bell');}
+    sync();
+  });
+  window.sfx=function(kind){
+    if(off)return;
+    try{
+      var C=window.AudioContext||window.webkitAudioContext;
+      if(!C)return; ctx=ctx||new C();
+      if(ctx.state==='suspended')ctx.resume();
+      var t=ctx.currentTime;
+      if(kind==='flip'){
+        var len=Math.floor(ctx.sampleRate*.075),buf=ctx.createBuffer(1,len,ctx.sampleRate),d=buf.getChannelData(0);
+        for(var i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,3);
+        var src=ctx.createBufferSource();src.buffer=buf;
+        var f=ctx.createBiquadFilter();f.type='bandpass';f.frequency.value=1500;f.Q.value=1.1;
+        var g=ctx.createGain();g.gain.value=.10;
+        src.connect(f);f.connect(g);g.connect(ctx.destination);src.start(t);
+      }else{
+        var fs=kind==='bell'?[784,1046,1318]:[880];
+        fs.forEach(function(f,i){
+          var o=ctx.createOscillator(),g=ctx.createGain(),st=t+i*.055;
+          o.type='sine';o.frequency.value=f;
+          g.gain.setValueAtTime(.0001,st);
+          g.gain.linearRampToValueAtTime(kind==='bell'?.07:.05,st+.008);
+          g.gain.exponentialRampToValueAtTime(.0001,st+.34);
+          o.connect(g);g.connect(ctx.destination);o.start(st);o.stop(st+.38);
+        });
+      }
+    }catch(err){}
+  };
+  document.addEventListener('click',function(e){
+    if(e.target.closest&&e.target.closest('#snd'))return;
+    if(e.target.closest&&e.target.closest('.pcard,.tl-item,[data-story],.gitem,.g-shot,.honor-card,.city-card'))sfx('flip');
+    else if(e.target.closest&&e.target.closest('a,button,.cta'))sfx('tap');
+  },true);
+  sync();
+});
+</script>
+
+
+<button id="snd" type="button" aria-label="开启背景音乐" aria-pressed="false">
+  <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l10-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="16" cy="16" r="3"/></svg>
+  <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
+</button>
+<div id="sndtoast">背景音乐已开启 · 点右下角可关闭</div>
+<audio id="bgm" src="assets/audio/bgm.mp3" loop preload="none"></audio>
+</body></html>
